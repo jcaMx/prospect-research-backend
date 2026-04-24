@@ -1,0 +1,594 @@
+{
+  "prospect_input": {
+    "name": "Pournami Pottekat",
+    "title": "Product Designer",
+    "company": "Kahana",
+    "linkedin_url": "https://www.linkedin.com/in/pournamipottekat/",
+    "company_website": ""
+  },
+  "summary": "Pournami Pottekat is a product designer currently working at Kahana, a small technology company based in Chicago, Illinois, which focuses on internet and software solutions. With a strong background in computer software, Pournami possesses a diverse skill set that includes user experience design, agile project management, and front-end development, among others. Notably, Kahana, founded in 2019, operates in a competitive tech landscape, emphasizing innovative design strategies and user-centered approaches. Pournami's experience spans various roles in both for-profit and non-profit sectors, highlighting a commitment to enhancing user experiences across different platforms and industries.",
+  "search_results": [
+    "PDL profile found for pournami pottekat"
+  ],
+  "profile_enrichment": {
+    "full_name": "pournami pottekat",
+    "linkedin_url": "linkedin.com/in/pournamipottekat",
+    "industry": "computer software",
+    "skills": [
+      "adobe xd",
+      "agile project management",
+      "android development",
+      "bootstrap",
+      "c",
+      "c (programming language)",
+      "canva",
+      "cascading style sheets",
+      "contextual inquiry",
+      "data visualization",
+      "design strategy",
+      "express.js",
+      "figma",
+      "figma",
+      "front end development",
+      "hci",
+      "html5",
+      "human computer interaction",
+      "informatics",
+      "information architecture",
+      "javascript",
+      "leadership",
+      "mental model diagrams",
+      "microsoft powerpoint",
+      "mixed methods research",
+      "mongodb",
+      "node.js",
+      "observations",
+      "participatory research",
+      "photography",
+      "php",
+      "platform audit",
+      "product design",
+      "product management",
+      "project management",
+      "public speaking",
+      "qualitative and quantitative research methodologies",
+      "qualitative research",
+      "rapid prototyping",
+      "react.js",
+      "search engine optimization",
+      "social media",
+      "sql",
+      "strategic communications",
+      "usability design",
+      "usability testing",
+      "user experience",
+      "user experience design",
+      "user interface design",
+      "user interviews",
+      "user research",
+      "user surveys",
+      "ux research",
+      "voice user interface design",
+      "web design",
+      "web development",
+      "website audit",
+      "wireframing"
+    ],
+    "experience": [
+      {
+        "company": {
+          "name": "kahana",
+          "size": "1-10",
+          "id": "Q5if3hdiIK3pjlk6m9zxagyKfEqF",
+          "founded": 2019,
+          "industry": "internet",
+          "industry_v2": "technology, information and internet",
+          "location": {
+            "name": "chicago, illinois, united states",
+            "locality": "chicago",
+            "region": "illinois",
+            "metro": "chicago, illinois",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": "60610",
+            "geo": "41.82,-87.66"
+          },
+          "linkedin_url": "linkedin.com/company/kahana-co",
+          "linkedin_id": "66273609",
+          "facebook_url": "facebook.com/kahanallc",
+          "twitter_url": "twitter.com/kahanahub",
+          "website": "kahana.co"
+        },
+        "location_names": [
+          "chicago, illinois, united states"
+        ],
+        "end_date": null,
+        "start_date": "2025-07",
+        "title": {
+          "name": "product designer",
+          "class": "research_and_development",
+          "role": "product",
+          "sub_role": "product_design",
+          "levels": []
+        },
+        "is_primary": true
+      },
+      {
+        "company": {
+          "name": "knowbility",
+          "size": "1-10",
+          "id": "Y72W3g6kyTuGmpV2k1UoGACHxxSU",
+          "founded": 1999,
+          "industry": "non-profit organization management",
+          "industry_v2": "non-profit organizations",
+          "location": {
+            "name": "austin, texas, united states",
+            "locality": "austin",
+            "region": "texas",
+            "metro": "austin, texas",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "5930 middle fiskville road",
+            "address_line_2": null,
+            "postal_code": "78752",
+            "geo": "30.28,-97.80"
+          },
+          "linkedin_url": "linkedin.com/company/knowbility",
+          "linkedin_id": "40750",
+          "facebook_url": "facebook.com/knowbility",
+          "twitter_url": "twitter.com/knowbility",
+          "website": "knowbility.org"
+        },
+        "location_names": [
+          "austin, texas, united states"
+        ],
+        "end_date": null,
+        "start_date": "2025-06",
+        "title": {
+          "name": "product designer",
+          "class": "research_and_development",
+          "role": "product",
+          "sub_role": "product_design",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "iu corps",
+          "size": "1-10",
+          "id": "9VJVgXLX1l5yJ6DUNQAKBgxtdaip",
+          "founded": 2018,
+          "industry": "non-profit organization management",
+          "industry_v2": "non-profit organizations",
+          "location": {
+            "name": "bloomington, indiana, united states",
+            "locality": "bloomington",
+            "region": "indiana",
+            "metro": "bloomington, indiana",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": null,
+            "geo": "39.15,-86.52"
+          },
+          "linkedin_url": "linkedin.com/company/iu-corps",
+          "linkedin_id": "37012579",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "iucorps.indiana.edu"
+        },
+        "location_names": [],
+        "end_date": "2025-05",
+        "start_date": "2025-02",
+        "title": {
+          "name": "product designer",
+          "class": "research_and_development",
+          "role": "product",
+          "sub_role": "product_design",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "indiana university bloomington",
+          "size": "5001-10000",
+          "id": "FC5JJiZQfMmVuGI2lYYtIQDRK0vs",
+          "founded": 1820,
+          "industry": "higher education",
+          "industry_v2": null,
+          "location": {
+            "name": "bloomington, indiana, united states",
+            "locality": "bloomington",
+            "region": "indiana",
+            "metro": "bloomington, indiana",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "107 south indiana avenue",
+            "address_line_2": null,
+            "postal_code": "47405",
+            "geo": "39.15,-86.52"
+          },
+          "linkedin_url": "linkedin.com/company/indiana-university-bloomington",
+          "linkedin_id": "3325",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "projectmoonshine.org"
+        },
+        "location_names": [
+          "bloomington, indiana, united states"
+        ],
+        "end_date": "2025-05",
+        "start_date": "2024-08",
+        "title": {
+          "name": "research assistant @ community-computer interaction lab",
+          "class": "research_and_development",
+          "role": "research",
+          "sub_role": "academic",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "highway",
+          "size": "11-50",
+          "id": "r8BpC90eP3iMgEtXYPIUEQGbDSWx",
+          "founded": null,
+          "industry": "logistics and supply chain",
+          "industry_v2": "transportation, logistics, supply chain and storage",
+          "location": {
+            "name": "dallas, texas, united states",
+            "locality": "dallas",
+            "region": "texas",
+            "metro": "dallas, texas",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": "75225",
+            "geo": "32.80,-96.75"
+          },
+          "linkedin_url": "linkedin.com/company/highway-app",
+          "linkedin_id": "82988629",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "highway.com"
+        },
+        "location_names": [
+          "dallas, texas, united states"
+        ],
+        "end_date": "2024-12",
+        "start_date": "2024-08",
+        "title": {
+          "name": "product designer (iu hci / d collab)",
+          "class": "research_and_development",
+          "role": "product",
+          "sub_role": "product_design",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "indiana university bloomington",
+          "size": "5001-10000",
+          "id": "FC5JJiZQfMmVuGI2lYYtIQDRK0vs",
+          "founded": 1820,
+          "industry": "higher education",
+          "industry_v2": null,
+          "location": {
+            "name": "bloomington, indiana, united states",
+            "locality": "bloomington",
+            "region": "indiana",
+            "metro": "bloomington, indiana",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "107 south indiana avenue",
+            "address_line_2": null,
+            "postal_code": "47405",
+            "geo": "39.15,-86.52"
+          },
+          "linkedin_url": "linkedin.com/company/indiana-university-bloomington",
+          "linkedin_id": "3325",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "projectmoonshine.org"
+        },
+        "location_names": [
+          "bloomington, indiana, united states"
+        ],
+        "end_date": "2025-05",
+        "start_date": "2023-08",
+        "title": {
+          "name": "associate instructor",
+          "class": "services",
+          "role": "education",
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "google developer student clubs, siesgst",
+          "size": "11-50",
+          "id": "HJFj4OHZWQ6vGJJaq9SlTAWwVHOF",
+          "founded": 2019,
+          "industry": "information technology and services",
+          "industry_v2": "education",
+          "location": {
+            "name": "navi mumbai, maharashtra, india",
+            "locality": "navi mumbai",
+            "region": "maharashtra",
+            "metro": null,
+            "country": "india",
+            "continent": "asia",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": "4000706",
+            "geo": null
+          },
+          "linkedin_url": "linkedin.com/company/dsc-sies-gst",
+          "linkedin_id": "76105663",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "chat.whatsapp.com/fvjetvhs6dqkgxse7ps4yo"
+        },
+        "location_names": [],
+        "end_date": "2023-05",
+        "start_date": "2022-08",
+        "title": {
+          "name": "design lead",
+          "class": "services",
+          "role": "creative",
+          "sub_role": "graphic_design",
+          "levels": [
+            "manager"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "innovizia technologies",
+          "size": "11-50",
+          "id": "z9XXWIZnfrL87KsyAtv8VwRSAx1y",
+          "founded": 2010,
+          "industry": "information technology and services",
+          "industry_v2": "it services and it consulting",
+          "location": {
+            "name": "tulsiwadi, maharashtra, india",
+            "locality": "tulsiwadi",
+            "region": "maharashtra",
+            "metro": null,
+            "country": "india",
+            "continent": "asia",
+            "street_address": "239 station near mumbai central west tardeo",
+            "address_line_2": null,
+            "postal_code": "400034",
+            "geo": "19.00,72.84"
+          },
+          "linkedin_url": "linkedin.com/company/innovizia-technologies-pvt-ltd",
+          "linkedin_id": "74483561",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "innovizia.com"
+        },
+        "location_names": [],
+        "end_date": "2022-08",
+        "start_date": "2022-06",
+        "title": {
+          "name": "product designer",
+          "class": "research_and_development",
+          "role": "product",
+          "sub_role": "product_design",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "technical team sies gst",
+          "size": "11-50",
+          "id": "nSSKoA8DClPm154KrlGx7AUVacf9",
+          "founded": 2014,
+          "industry": "education management",
+          "industry_v2": "education administration programs",
+          "location": {
+            "name": "navi mumbai, maharashtra, india",
+            "locality": "navi mumbai",
+            "region": "maharashtra",
+            "metro": null,
+            "country": "india",
+            "continent": "asia",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": null,
+            "geo": null
+          },
+          "linkedin_url": "linkedin.com/company/technical-team-sies-gst",
+          "linkedin_id": "67756906",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [],
+        "end_date": "2023-05",
+        "start_date": "2021-07",
+        "title": {
+          "name": "user experience designer",
+          "class": "research_and_development",
+          "role": "product",
+          "sub_role": "product_design",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "lab systems (i) pvt. ltd.",
+          "size": "51-200",
+          "id": "MNXRs3wWsXcxKPCKnVdeyQxKeyBH",
+          "founded": 1989,
+          "industry": "information technology and services",
+          "industry_v2": "it services and it consulting",
+          "location": {
+            "name": "mumbai, maharashtra, india",
+            "locality": "mumbai",
+            "region": "maharashtra",
+            "metro": null,
+            "country": "india",
+            "continent": "asia",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": null,
+            "geo": "19.07,72.87"
+          },
+          "linkedin_url": "linkedin.com/company/lab-systems-india-pvt.ltd.",
+          "linkedin_id": "2095169",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "labsystems.co.in"
+        },
+        "location_names": [],
+        "end_date": "2021-10",
+        "start_date": "2021-07",
+        "title": {
+          "name": "user experience designer",
+          "class": "research_and_development",
+          "role": "product",
+          "sub_role": "product_design",
+          "levels": []
+        },
+        "is_primary": false
+      }
+    ],
+    "education": [
+      {
+        "school": {
+          "name": "indiana university bloomington",
+          "type": "post-secondary institution",
+          "id": "k2gkwBkZU2R-xgm09JvJZA_0",
+          "location": {
+            "name": "bloomington, indiana, united states",
+            "locality": "bloomington",
+            "region": "indiana",
+            "country": "united states",
+            "continent": "north america"
+          },
+          "linkedin_url": "linkedin.com/school/indiana-university-bloomington",
+          "facebook_url": "facebook.com/indianauniversity",
+          "twitter_url": "twitter.com/iubloomington",
+          "linkedin_id": "3325",
+          "website": "bloomington.iu.edu",
+          "domain": "iu.edu"
+        },
+        "degrees": [
+          "master of science",
+          "masters"
+        ],
+        "start_date": "2023-08",
+        "end_date": "2025-05",
+        "majors": [
+          "design"
+        ],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "sies graduate school of technology",
+          "type": "post-secondary institution",
+          "id": "WDsUlwy8-yEnNoqa6tYBTg_0",
+          "location": {
+            "name": "darave, maharashtra, india",
+            "locality": "darave",
+            "region": "maharashtra",
+            "country": "india",
+            "continent": "asia"
+          },
+          "linkedin_url": "linkedin.com/school/sies-graduate-school-of-technology",
+          "facebook_url": null,
+          "twitter_url": null,
+          "linkedin_id": "15250694",
+          "website": "siesgst.ac.in",
+          "domain": "siesgst.ac.in"
+        },
+        "degrees": [
+          "bachelors",
+          "bachelor of engineering"
+        ],
+        "start_date": "2019",
+        "end_date": "2023",
+        "majors": [
+          "computer engineering"
+        ],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "university of mumbai",
+          "type": "post-secondary institution",
+          "id": "iwTeQwuMMA-uwRg0ZtQygA_0",
+          "location": {
+            "name": "mumbai, maharashtra, india",
+            "locality": "mumbai",
+            "region": "maharashtra",
+            "country": "india",
+            "continent": "asia"
+          },
+          "linkedin_url": "linkedin.com/school/university-of-mumbai",
+          "facebook_url": "facebook.com/uom-university-of-mumbai-979929352197976",
+          "twitter_url": "twitter.com/uni_mumbai",
+          "linkedin_id": "15093732",
+          "website": "mu.ac.in",
+          "domain": "mu.ac.in"
+        },
+        "degrees": [
+          "bachelor of engineering",
+          "bachelors"
+        ],
+        "start_date": "2019-01",
+        "end_date": "2023",
+        "majors": [
+          "computer engineering"
+        ],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "saraswati education society high school and jr. college",
+          "type": null,
+          "id": null,
+          "location": null,
+          "linkedin_url": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "linkedin_id": null,
+          "website": null,
+          "domain": null
+        },
+        "degrees": [],
+        "start_date": "2004",
+        "end_date": "2019",
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      }
+    ],
+    "source": "pdl"
+  },
+  "evaluation": "enough_information",
+  "confidence_score": 0.7,
+  "missing_fields": [
+    "sources"
+  ],
+  "retry_count": 1
+}

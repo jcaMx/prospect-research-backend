@@ -1,0 +1,674 @@
+{
+  "prospect_input": {
+    "name": "Cydney Kaplan",
+    "title": "Certified Recreation Therapist / Founder",
+    "company": "BrainFit Co",
+    "linkedin_url": "https://www.linkedin.com/in/cydney-kaplan/",
+    "company_website": ""
+  },
+  "summary": "Cydney Kaplan is a certified recreation therapist and the founder of BrainFit Co, a small company based in West Hollywood, California, that focuses on health and human services, particularly in the areas of brain fitness and therapeutic recreation for seniors. With extensive experience in aging in place, Alzheimer's care, and dementia care, Kaplan has developed a strong skill set in patient care, case management, and community outreach. Notably, her company emphasizes innovative approaches to mental fitness and wellness, catering to the growing demand for specialized services in the healthcare industry as the population ages. Additionally, Kaplan is also a magician, showcasing her creativity and interpersonal skills in both her therapeutic and entertainment endeavors.",
+  "search_results": [
+    "PDL profile found for cydney kaplan"
+  ],
+  "profile_enrichment": {
+    "full_name": "cydney kaplan",
+    "linkedin_url": "linkedin.com/in/cydney-kaplan",
+    "industry": "hospital & health care",
+    "skills": [
+      "aging in place",
+      "alzheimer's care",
+      "alzheimer's disease",
+      "american sign language",
+      "analytical skills",
+      "appropriate assessment",
+      "assisted living",
+      "brain fitness",
+      "care planning",
+      "case management",
+      "case managment",
+      "clinical skills",
+      "community outreach",
+      "covid 19 compliance officer",
+      "cpr certified",
+      "creativity and innovation",
+      "dementia care",
+      "developmental disabilities",
+      "driving results",
+      "elder care",
+      "event planning",
+      "gerontology",
+      "group therapy",
+      "health education",
+      "healthcare",
+      "healthcare management",
+      "home care",
+      "interpersonal skills",
+      "magician",
+      "marketing",
+      "mental fitness",
+      "mental health",
+      "microsoft word",
+      "neuroplasticity",
+      "non profits",
+      "nonprofits",
+      "patient care",
+      "patient satisfaction",
+      "program development",
+      "public speaking",
+      "recreation",
+      "recreation therapy",
+      "retirement homes",
+      "senior services",
+      "seniors",
+      "sign language",
+      "social services",
+      "teaching",
+      "therapeutic recreation",
+      "treatment",
+      "trivia",
+      "wellness"
+    ],
+    "experience": [
+      {
+        "company": {
+          "name": "brainfit co",
+          "size": "1-10",
+          "id": "OaBoaqbv3Yi53YXBB45QFwt3Ge8b",
+          "founded": 2017,
+          "industry": null,
+          "industry_v2": "health and human services",
+          "location": null,
+          "linkedin_url": "linkedin.com/company/brain-fit-co",
+          "linkedin_id": "105657286",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "brainfitco.com"
+        },
+        "location_names": [
+          "west hollywood, california, united states"
+        ],
+        "end_date": null,
+        "start_date": "2012-06",
+        "title": {
+          "name": "certified recreation therapist / founder",
+          "class": "services",
+          "role": "health",
+          "sub_role": null,
+          "levels": [
+            "owner"
+          ]
+        },
+        "is_primary": true
+      },
+      {
+        "company": {
+          "name": "cydney kaplan magic",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": null,
+        "start_date": "2018-07",
+        "title": {
+          "name": "magician",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "the magic castle\u00ae",
+          "size": "51-200",
+          "id": "x4zsjIUXQemZkYfmNB5YlQX7QtGa",
+          "founded": 1963,
+          "industry": "hospitality",
+          "industry_v2": "hospitality",
+          "location": {
+            "name": "los angeles, california, united states",
+            "locality": "los angeles",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "7001 franklin avenue",
+            "address_line_2": null,
+            "postal_code": "90028",
+            "geo": "34.00,-118.21"
+          },
+          "linkedin_url": "linkedin.com/company/academy-of-magical-arts",
+          "linkedin_id": "3917709",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "magiccastle.org"
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": null,
+        "start_date": "2018-05",
+        "title": {
+          "name": "magician member",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "glendale memorial hospital and health center",
+          "size": "1-10",
+          "id": "3O72MsJa6jzLd4DvoHI9Cgbd1jHg",
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": "linkedin.com/company/glendale-memorial-hospital-and-health-center",
+          "linkedin_id": "2747386",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "glendale, california, united states"
+        ],
+        "end_date": "2024-11",
+        "start_date": "2017-11",
+        "title": {
+          "name": "recreation therapist",
+          "class": "services",
+          "role": "health",
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "look what i got",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2019-01",
+        "start_date": "2017-11",
+        "title": {
+          "name": "co-host",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "verdugo hills medical assoc",
+          "size": "11-50",
+          "id": "U8NdENSt01wh0B3Ku1jdGg7hAGbB",
+          "founded": null,
+          "industry": "hospital & health care",
+          "industry_v2": "hospitals and health care",
+          "location": {
+            "name": "glendale, california, united states",
+            "locality": "glendale",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "544 north glendale avenue",
+            "address_line_2": null,
+            "postal_code": "91206",
+            "geo": "34.15,-118.26"
+          },
+          "linkedin_url": "linkedin.com/company/verdugo-hills-medical-assoc",
+          "linkedin_id": "3957406",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "vhma.com"
+        },
+        "location_names": [
+          "glendale, california, united states"
+        ],
+        "end_date": "2017-06",
+        "start_date": "2015-03",
+        "title": {
+          "name": "recreation therapist",
+          "class": "services",
+          "role": "health",
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "brainfit",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "west hollywood, california, united states"
+        ],
+        "end_date": null,
+        "start_date": "2012-06",
+        "title": {
+          "name": "certified recreation therapist",
+          "class": "services",
+          "role": "health",
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "belmont village senior living",
+          "size": "1001-5000",
+          "id": "anaDTuC4e7BvQs5QKOYyNgih5IKJ",
+          "founded": 1997,
+          "industry": "hospital & health care",
+          "industry_v2": "hospitals and health care",
+          "location": {
+            "name": "houston, texas, united states",
+            "locality": "houston",
+            "region": "texas",
+            "metro": "houston, texas",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "7660 woodway drive",
+            "address_line_2": null,
+            "postal_code": "77063",
+            "geo": "29.71,-95.42"
+          },
+          "linkedin_url": "linkedin.com/company/belmontvillageseniorliving",
+          "linkedin_id": "67012",
+          "facebook_url": "facebook.com/belmontvillagehc",
+          "twitter_url": "twitter.com/belmontvillage_",
+          "website": "belmontvillage.com"
+        },
+        "location_names": [],
+        "end_date": "2012-05",
+        "start_date": "2009-05",
+        "title": {
+          "name": "activities director",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": [
+            "director"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "free range media",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [],
+        "end_date": "2009-03",
+        "start_date": "2008-12",
+        "title": {
+          "name": "producer",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "pilgrim films and television",
+          "size": "1-10",
+          "id": "wUclj5X5YjCEsYjWdHiR3QOQ5ZoS",
+          "founded": null,
+          "industry": "broadcast media",
+          "industry_v2": "broadcast media production and distribution",
+          "location": null,
+          "linkedin_url": "linkedin.com/company/pilgrim-films-and-television",
+          "linkedin_id": "1375394",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "progistyl.com"
+        },
+        "location_names": [],
+        "end_date": "2008-07",
+        "start_date": "2008-06",
+        "title": {
+          "name": "story producer",
+          "class": "services",
+          "role": "creative",
+          "sub_role": "journalism",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "rocket science laboratories",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [],
+        "end_date": "2008-05",
+        "start_date": "2008-04",
+        "title": {
+          "name": "story ap",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "cbs media ventures",
+          "size": "1001-5000",
+          "id": "Y0r28FMwCbfegjRrBe4oHAqGl5jo",
+          "founded": 2023,
+          "industry": "entertainment",
+          "industry_v2": "entertainment providers",
+          "location": {
+            "name": "new york, new york, united states",
+            "locality": "new york",
+            "region": "new york",
+            "metro": "new york, new york",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": "10019",
+            "geo": "40.75,-73.98"
+          },
+          "linkedin_url": "linkedin.com/company/cbsmediaventures",
+          "linkedin_id": "14456",
+          "facebook_url": "facebook.com/cbstvd",
+          "twitter_url": null,
+          "website": "cbstvd.com"
+        },
+        "location_names": [
+          "studio city, california, united states"
+        ],
+        "end_date": "2008-01",
+        "start_date": "2007-10",
+        "title": {
+          "name": "casting",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "the g group",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [],
+        "end_date": "2007-07",
+        "start_date": "2007-05",
+        "title": {
+          "name": "associate producer",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "survivor inc",
+          "size": "1-10",
+          "id": "buTpj6BzwzPFqo3hQu4zAgjU79ho",
+          "founded": null,
+          "industry": "mental health care",
+          "industry_v2": "mental health care",
+          "location": {
+            "name": "el monte, california, united states",
+            "locality": "el monte",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "14091 sunrise drive",
+            "address_line_2": null,
+            "postal_code": "90602",
+            "geo": "33.98,-117.92"
+          },
+          "linkedin_url": "linkedin.com/company/survivor-inc",
+          "linkedin_id": "8900388",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "survivorsinc.org"
+        },
+        "location_names": [],
+        "end_date": "2006",
+        "start_date": "2005",
+        "title": {
+          "name": "casting associate",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "discovery production group",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [],
+        "end_date": "2006-10",
+        "start_date": "2005-10",
+        "title": {
+          "name": "segment producer",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "survivor 9 mark burnett production",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [],
+        "end_date": "2004",
+        "start_date": "2004",
+        "title": {
+          "name": "casting associate",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      }
+    ],
+    "education": [
+      {
+        "school": {
+          "name": "metropolitan state university of denver",
+          "type": "post-secondary institution",
+          "id": "efU5J-tmA65sVLVf96OYAw_0",
+          "location": {
+            "name": "denver, colorado, united states",
+            "locality": "denver",
+            "region": "colorado",
+            "country": "united states",
+            "continent": "north america"
+          },
+          "linkedin_url": "linkedin.com/school/metropolitan-state-university-of-denver",
+          "facebook_url": "facebook.com/msudenver",
+          "twitter_url": "twitter.com/msudenver",
+          "linkedin_id": "14928",
+          "website": "msudenver.edu",
+          "domain": "msudenver.edu"
+        },
+        "degrees": [
+          "bachelor of arts",
+          "bachelors"
+        ],
+        "start_date": "1999",
+        "end_date": "2001",
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "university of iowa",
+          "type": "post-secondary institution",
+          "id": "Nvo-zAstKB4L7A8rNp8k2w_0",
+          "location": {
+            "name": "iowa city, iowa, united states",
+            "locality": "iowa city",
+            "region": "iowa",
+            "country": "united states",
+            "continent": "north america"
+          },
+          "linkedin_url": "linkedin.com/school/university-of-iowa",
+          "facebook_url": "facebook.com/universityofiowa",
+          "twitter_url": "twitter.com/uiowa",
+          "linkedin_id": "5258",
+          "website": "jobs.uiowa.edu",
+          "domain": "uiowa.edu"
+        },
+        "degrees": [
+          "bachelors",
+          "bachelor of arts"
+        ],
+        "start_date": "1994",
+        "end_date": "1998",
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "university of iowa",
+          "type": "post-secondary institution",
+          "id": "Nvo-zAstKB4L7A8rNp8k2w_0",
+          "location": {
+            "name": "iowa city, iowa, united states",
+            "locality": "iowa city",
+            "region": "iowa",
+            "country": "united states",
+            "continent": "north america"
+          },
+          "linkedin_url": "linkedin.com/school/university-of-iowa",
+          "facebook_url": "facebook.com/universityofiowa",
+          "twitter_url": "twitter.com/uiowa",
+          "linkedin_id": "5258",
+          "website": "jobs.uiowa.edu",
+          "domain": "uiowa.edu"
+        },
+        "degrees": [],
+        "start_date": null,
+        "end_date": null,
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      }
+    ],
+    "source": "pdl"
+  },
+  "evaluation": "enough_information",
+  "confidence_score": 0.7,
+  "missing_fields": [
+    "sources"
+  ],
+  "retry_count": 1
+}

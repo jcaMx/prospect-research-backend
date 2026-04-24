@@ -1,0 +1,168 @@
+{
+  "prospect_input": {
+    "name": "Aditya Raghav",
+    "title": "Higher Education",
+    "company": "Aafm\u00ae (india)",
+    "linkedin_url": "LinkedIn: linkedin.com/in/aditya-raghav-778b30211",
+    "company_website": ""
+  },
+  "summary": "Aditya Raghav is a User Interface/User Experience Designer and Frontend Developer currently working at AAFM\u00ae (India), a higher education institution based in Delhi, India, which was founded in 2009. In his role, Aditya focuses on product design, contributing to the development of user-friendly educational platforms. He also has experience at Accuster Technologies Pvt. Ltd., a healthcare company, where he held a similar position. Notably, the higher education industry in India is rapidly evolving, with increasing emphasis on digital learning solutions, which positions AAFM\u00ae to leverage technology in enhancing educational accessibility and engagement.",
+  "search_results": [
+    "PDL profile found for aditya raghav"
+  ],
+  "profile_enrichment": {
+    "full_name": "aditya raghav",
+    "linkedin_url": "linkedin.com/in/aditya-raghav-778b30211",
+    "industry": "higher education",
+    "skills": [],
+    "experience": [
+      {
+        "company": {
+          "name": "aafm\u00ae (india)",
+          "size": "51-200",
+          "id": "A8ZOYFfGFUqZkeuIKmzQMARwdJXf",
+          "founded": 2009,
+          "industry": "higher education",
+          "industry_v2": "higher education",
+          "location": {
+            "name": "ramesh nagar h.o, delhi, india",
+            "locality": "ramesh nagar h.o",
+            "region": "delhi",
+            "metro": null,
+            "country": "india",
+            "continent": "asia",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": "110015",
+            "geo": "28.65,77.06"
+          },
+          "linkedin_url": "linkedin.com/company/aafmindia",
+          "linkedin_id": "2423090",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "aafmindia.co.in"
+        },
+        "location_names": [],
+        "end_date": null,
+        "start_date": "2025-11",
+        "title": {
+          "name": "user interface / user experience designer and frontend developer",
+          "class": "research_and_development",
+          "role": "product",
+          "sub_role": "product_design",
+          "levels": []
+        },
+        "is_primary": true
+      },
+      {
+        "company": {
+          "name": "accuster technologies pvt. ltd.",
+          "size": "201-500",
+          "id": "tpE2MO0dGFo87NBfWbG76QmGDX2y",
+          "founded": 2009,
+          "industry": "hospital & health care",
+          "industry_v2": "hospitals and health care",
+          "location": {
+            "name": "imt manesar, haryana, india",
+            "locality": "imt manesar",
+            "region": "haryana",
+            "metro": null,
+            "country": "india",
+            "continent": "asia",
+            "street_address": "plot no. 41 sector 8 imt manesar opposite maruti gate no. 1",
+            "address_line_2": null,
+            "postal_code": "122050",
+            "geo": "28.35,76.92"
+          },
+          "linkedin_url": "linkedin.com/company/accuster-technologies-pvt-ltd-",
+          "linkedin_id": "3883829",
+          "facebook_url": "facebook.com/accustertech",
+          "twitter_url": null,
+          "website": "accuster.com"
+        },
+        "location_names": [
+          "new delhi, delhi, india"
+        ],
+        "end_date": "2025-11",
+        "start_date": "2023-11",
+        "title": {
+          "name": "user interface / user experience designer & frontend developer",
+          "class": "research_and_development",
+          "role": "product",
+          "sub_role": "product_design",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "truth institute",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "chandausi, uttar pradesh, india"
+        ],
+        "end_date": "2023-08",
+        "start_date": "2021-07",
+        "title": {
+          "name": "technical support engineer",
+          "class": "services",
+          "role": "support",
+          "sub_role": "customer_support",
+          "levels": []
+        },
+        "is_primary": false
+      }
+    ],
+    "education": [
+      {
+        "school": {
+          "name": "jitesh vlog",
+          "type": "post-secondary institution",
+          "id": "Bwk0APx6BowxTnYBgT2nqQ_0",
+          "location": {
+            "name": "delhi, delhi, india",
+            "locality": "delhi",
+            "region": "delhi",
+            "country": "india",
+            "continent": "asia"
+          },
+          "linkedin_url": "linkedin.com/school/jiteshvlog",
+          "facebook_url": null,
+          "twitter_url": null,
+          "linkedin_id": "15094372",
+          "website": null,
+          "domain": null
+        },
+        "degrees": [
+          "bachelors"
+        ],
+        "start_date": "2018-01",
+        "end_date": "2021-12",
+        "majors": [
+          "computer application",
+          "computer science"
+        ],
+        "minors": [],
+        "gpa": null
+      }
+    ],
+    "source": "pdl"
+  },
+  "evaluation": "enough_information",
+  "confidence_score": 0.7,
+  "missing_fields": [
+    "sources"
+  ],
+  "retry_count": 1
+}

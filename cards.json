@@ -1,0 +1,679 @@
+[
+  {
+    "card": {
+      "name": {
+        "first": "Nancy",
+        "last": "Spear",
+        "middle": ""
+      },
+      "company": {
+        "name": "Nancy's Tech Help",
+        "role": "",
+        "website": "www.nancystechhelp.com"
+      },
+      "email": "nancy@nancystechhelp.com",
+      "phones": [
+        {
+          "phone": "310-365-9951",
+          "type": "mobile"
+        }
+      ],
+      "location": {},
+      "notes": {
+        "card": "Patiently teaching the basics of iPads, iPhones & computers",
+        "contact": ""
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "Chelsey",
+        "last": "Engerran-Singh",
+        "middle": ""
+      },
+      "company": {
+        "name": "Sunrise Senior Living",
+        "role": "Activities & Volunteer Coordinator",
+        "website": "sunriseseniorliving.com"
+      },
+      "email": "BeverlyHills.AVC@sunriseseniorliving.com",
+      "phones": [
+        {
+          "phone": "310-274-4479",
+          "type": "office"
+        }
+      ],
+      "location": {
+        "address": "201 N Crescent Dr",
+        "city": "Beverly Hills",
+        "region": "CA",
+        "postalcode": "90210",
+        "country": "USA"
+      },
+      "notes": {
+        "card": "RCEEF 198320179",
+        "contact": ""
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "Benjamin",
+        "last": "Mack",
+        "middle": ""
+      },
+      "company": {
+        "name": "JFSCare",
+        "role": "Manager, OnDemand Caregiver Support",
+        "website": "www.jfscare.org"
+      },
+      "email": "bmack@jfscare.org",
+      "phones": [
+        {
+          "phone": "213-383-2273",
+          "type": "office"
+        },
+        {
+          "phone": "516-680-1279",
+          "type": "mobile"
+        },
+        {
+          "phone": "213-383-2223",
+          "type": "fax"
+        }
+      ],
+      "location": {
+        "address": "4601 Wilshire Boulevard, Suite 120",
+        "city": "Los Angeles",
+        "region": "CA",
+        "postalcode": "90010",
+        "country": "USA"
+      },
+      "notes": {
+        "card": "",
+        "contact": ""
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "Bonnie",
+        "last": "Davis",
+        "middle": ""
+      },
+      "company": {
+        "name": "A Home That Cares",
+        "role": "",
+        "website": "www.ahomethatcares.com"
+      },
+      "email": "",
+      "phones": [],
+      "location": {},
+      "notes": {
+        "card": "Assisted Living, Retirement Living, Dementia Care, Residential Care",
+        "contact": "Connecting Families to Senior Living Options That Make Sense"
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "Favian",
+        "last": "Guerrero",
+        "middle": ""
+      },
+      "company": {
+        "name": "The Rehabilitation Centre of Beverly Hills",
+        "role": "Admissions & Marketing Assistant",
+        "website": "rehabcentre.com"
+      },
+      "email": "Favian.Guerrero@rehabcentre.com",
+      "phones": [
+        {
+          "phone": "424-599-6045",
+          "type": "mobile"
+        },
+        {
+          "phone": "323-782-1500",
+          "type": "office"
+        },
+        {
+          "phone": "310-735-2003",
+          "type": "fax"
+        }
+      ],
+      "location": {},
+      "notes": {
+        "card": "",
+        "contact": ""
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "Miriam",
+        "last": "Caiden",
+        "middle": ""
+      },
+      "company": {
+        "name": "Wise & Healthy Aging",
+        "role": "Master Trainer & Lead Educator",
+        "website": ""
+      },
+      "email": "",
+      "phones": [],
+      "location": {},
+      "notes": {
+        "card": "Adult Day Center",
+        "contact": ""
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "",
+        "last": "",
+        "middle": ""
+      },
+      "company": {
+        "name": "",
+        "role": "",
+        "website": ""
+      },
+      "email": "",
+      "phones": [
+        {
+          "phone": "310-476-9720",
+          "type": "office"
+        }
+      ],
+      "location": {},
+      "notes": {
+        "card": "Medicare: Part A, B, C, D. There is NO COST for our services!",
+        "contact": "Call your local Health Plan Advisor"
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "Barry",
+        "last": "Sikov",
+        "middle": "A"
+      },
+      "company": {
+        "name": "Belair Insurance Services Inc.",
+        "role": "President / CEO",
+        "website": "www.belairinsuranceservices.com"
+      },
+      "email": "barry@belairins.com",
+      "phones": [
+        {
+          "phone": "310-476-9720",
+          "type": "office"
+        },
+        {
+          "phone": "310-476-9731",
+          "type": "fax"
+        }
+      ],
+      "location": {
+        "address": "522 S. Sepulveda Blvd, Suite 307",
+        "city": "Los Angeles",
+        "region": "CA",
+        "postalcode": "90049-3539",
+        "country": "USA"
+      },
+      "notes": {
+        "card": "CA Insurance Licenses 0C23434 / 0E26092",
+        "contact": ""
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "Angela",
+        "last": "Fairhurst",
+        "middle": ""
+      },
+      "company": {
+        "name": "Geri-Gadgets",
+        "role": "CEO - Founder",
+        "website": ""
+      },
+      "email": "angela@geri-gadgets.com",
+      "phones": [
+        {
+          "phone": "310-614-9046",
+          "type": "mobile"
+        }
+      ],
+      "location": {},
+      "notes": {
+        "card": "Interactive Ways to Improve Quality of Life",
+        "contact": ""
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "David",
+        "last": "Deedwania",
+        "middle": ""
+      },
+      "company": {
+        "name": "The Watermark at Westwood Village",
+        "role": "Vibrant Life Director",
+        "website": "watermarkwestwood.com"
+      },
+      "email": "",
+      "phones": [
+        {
+          "phone": "310-208-4590",
+          "type": "office"
+        }
+      ],
+      "location": {
+        "address": "947 Tiverton Avenue",
+        "city": "Los Angeles",
+        "region": "CA",
+        "postalcode": "90024",
+        "country": "USA"
+      },
+      "notes": {
+        "card": "RCFE #198320127",
+        "contact": ""
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "Clinton",
+        "last": "Thompson",
+        "middle": ""
+      },
+      "company": {
+        "name": "VITAS",
+        "role": "Representative",
+        "website": ""
+      },
+      "email": "clinton.thompson@vitas.com",
+      "phones": [],
+      "location": {
+        "address": "16830 Ventura Boulevard, Suite 315",
+        "city": "Encino",
+        "region": "CA",
+        "postalcode": "91436",
+        "country": "USA"
+      },
+      "notes": {
+        "card": "",
+        "contact": ""
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "Dani",
+        "last": "Klein Modisett",
+        "middle": ""
+      },
+      "company": {
+        "name": "Laughter on Call",
+        "role": "Founder/CEO",
+        "website": "www.laughteroncall.com"
+      },
+      "email": "dani@laughteroncall.com",
+      "phones": [
+        {
+          "phone": "805-254-4242",
+          "type": "mobile"
+        }
+      ],
+      "location": {},
+      "notes": {
+        "card": "",
+        "contact": "Eliza Hubern - 845-781-8903"
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "Stephanie",
+        "last": "Koffman",
+        "middle": ""
+      },
+      "company": {
+        "name": "The Watermark at Westwood Village",
+        "role": "Senior Executive Director",
+        "website": "watermarkwestwood.com"
+      },
+      "email": "westwoodvillageED@islllc.com",
+      "phones": [
+        {
+          "phone": "310-208-4590",
+          "type": "office"
+        }
+      ],
+      "location": {
+        "address": "947 Tiverton Avenue",
+        "city": "Los Angeles",
+        "region": "CA",
+        "postalcode": "90024",
+        "country": "USA"
+      },
+      "notes": {
+        "card": "RCFE #198320127",
+        "contact": ""
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "Mark",
+        "last": "Van Norman",
+        "middle": ""
+      },
+      "company": {
+        "name": "Edward Jones",
+        "role": "Financial Advisor (Se Habla Español)",
+        "website": "edwardjones.com/mark-vannorman"
+      },
+      "email": "mark.vannorman@edwardjones.com",
+      "phones": [
+        {
+          "phone": "310-726-9736",
+          "type": "office"
+        },
+        {
+          "phone": "310-863-9801",
+          "type": "mobile"
+        },
+        {
+          "phone": "888-864-3496",
+          "type": "fax"
+        }
+      ],
+      "location": {
+        "address": "2121 Rosecrans Ave Suite 2330",
+        "city": "El Segundo",
+        "region": "CA",
+        "postalcode": "90245",
+        "country": "USA"
+      },
+      "notes": {
+        "card": "CA Insurance License #0I01034, CA Agency Number 0C24309",
+        "contact": ""
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "Stephanie",
+        "last": "Koffman",
+        "middle": ""
+      },
+      "company": {
+        "name": "The Watermark at Westwood Village",
+        "role": "Senior Executive Director",
+        "website": "watermarkwestwood.com"
+      },
+      "email": "westwoodvillageED@islllc.com",
+      "phones": [
+        {
+          "phone": "310-208-4590",
+          "type": "office"
+        }
+      ],
+      "location": {
+        "address": "947 Tiverton Avenue",
+        "city": "Los Angeles",
+        "region": "CA",
+        "postalcode": "90024",
+        "country": "USA"
+      },
+      "notes": {
+        "card": "RCFE #198320127",
+        "contact": ""
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "Missa",
+        "last": "De Leon",
+        "middle": ""
+      },
+      "company": {
+        "name": "The Watermark at Westwood Village",
+        "role": "Sales Director",
+        "website": "WestwoodVillageSeniorLiving.com"
+      },
+      "email": "MaDeLeon@discoverymgt.com",
+      "phones": [
+        {
+          "phone": "310-208-4590",
+          "type": "office"
+        }
+      ],
+      "location": {
+        "address": "947 Tiverton Avenue",
+        "city": "Los Angeles",
+        "region": "CA",
+        "postalcode": "90024",
+        "country": "USA"
+      },
+      "notes": {
+        "card": "RCFE LICENSE #198320127",
+        "contact": ""
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "Tashma",
+        "last": "Body",
+        "middle": ""
+      },
+      "company": {
+        "name": "Rose's Agency Home Care",
+        "role": "Care Manager",
+        "website": ""
+      },
+      "email": "Tashma@rosesagencyhomecare.com",
+      "phones": [
+        {
+          "phone": "323-937-3022",
+          "type": "office"
+        },
+        {
+          "phone": "323-793-8294",
+          "type": "mobile"
+        }
+      ],
+      "location": {
+        "address": "585 S. Fairfax Ave",
+        "city": "Los Angeles",
+        "region": "CA",
+        "postalcode": "90036",
+        "country": "USA"
+      },
+      "notes": {},
+      "contact": ""
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "Stephen",
+        "last": "Carmody",
+        "middle": ""
+      },
+      "company": {
+        "name": "Windsor Care Center of Cheviot Hills",
+        "role": "Director of Admissions & Marketing",
+        "website": "www.windsorcares.com"
+      },
+      "email": "scarmody@windsorcares.com",
+      "phones": [
+        {
+          "phone": "310-839-4100",
+          "type": "office"
+        },
+        {
+          "phone": "310-839-9116",
+          "type": "fax"
+        }
+      ],
+      "location": {
+        "address": "3533 Motor Ave",
+        "city": "Los Angeles",
+        "region": "CA",
+        "postalcode": "90034",
+        "country": "USA"
+      },
+      "notes": {
+        "card": "",
+        "contact": ""
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "Bunni",
+        "last": "Dybnis",
+        "middle": ""
+      },
+      "company": {
+        "name": "Aging Life Matters",
+        "role": "President",
+        "website": "www.aginglifematters.com"
+      },
+      "email": "bunni@aginglifematters.com",
+      "phones": [
+        {
+          "phone": "310-486-9515",
+          "type": "mobile"
+        }
+      ],
+      "location": {
+        "address": "10520 Rochester Avenue",
+        "city": "Los Angeles",
+        "region": "CA",
+        "postalcode": "90024",
+        "country": "USA"
+      },
+      "notes": {
+        "card": "MA, LMFT, CMC",
+        "contact": ""
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "Hadas",
+        "last": "Abouaf",
+        "middle": ""
+      },
+      "company": {
+        "name": "MedDivide Nursing",
+        "role": "Founder, Medication Manager",
+        "website": "www.meddivide.com"
+      },
+      "email": "meddivide@gmail.com",
+      "phones": [
+        {
+          "phone": "310-498-1941",
+          "type": "mobile"
+        }
+      ],
+      "location": {
+        "address": "11664 National Blvd #421",
+        "city": "Los Angeles",
+        "region": "CA",
+        "postalcode": "90064",
+        "country": "USA"
+      },
+      "notes": {
+        "card": "\"Just what the doctor ordered\"",
+        "contact": ""
+      }
+    }
+  },
+  {
+    "card": {
+      "name": {
+        "first": "Cydney",
+        "last": "Kaplan",
+        "middle": ""
+      },
+      "company": {
+        "name": "BrainFit",
+        "role": "",
+        "website": "BrainFitCo.com"
+      },
+      "email": "Cydney@BrainFitCo.com",
+      "phones": [
+        {
+          "phone": "323-333-8774",
+          "type": "mobile"
+        }
+      ],
+      "location": {},
+      "notes": {},
+      "contact": ""
+    }
+  },
+  {
+  "card": {
+    "name": {
+      "first": "Benny",
+      "last": "Medina",
+      "middle": ""
+    },
+    "company": {
+      "name": "The Watermark at Beverly Hills",
+      "role": "Community Life Director",
+      "website": "beverlyhills.watermarkcommunities.com"
+    },
+    "email": "ANMedina@watermarkcommunities.com",
+    "phones": [
+      {
+        "phone": "310-860-9234",
+        "type": "office"
+      },
+      {
+        "phone": "310-860-0722",
+        "type": "fax"
+      }
+    ],
+    "location": {
+      "address": "220 North Clark Drive",
+      "city": "Beverly Hills",
+      "region": "CA",
+      "postalcode": "90211",
+      "country": "USA"
+    },
+    "notes": {
+      "card": "RCFE LICENSE #197609311",
+      "contact": ""
+    }
+  }
+}
+]

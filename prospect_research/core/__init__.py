@@ -1,0 +1,2 @@
+"""Core prospect research logic."""
+

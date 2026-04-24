@@ -1,0 +1,436 @@
+{
+  "prospect_input": {
+    "name": "Miriam Caiden",
+    "title": "Master Trainer and Educator",
+    "company": "WISE & Healthy Aging",
+    "linkedin_url": "https://www.linkedin.com/in/miriam-caiden-463aa782/",
+    "company_website": ""
+  },
+  "summary": "Miriam Caiden is a Master Trainer and Educator at Wise & Healthy Aging, a civic and social organization based in Santa Monica, California, that focuses on enhancing the quality of life for older adults through various educational programs and community outreach initiatives. With a strong background in adult education, curriculum design, and educational technology, she has been instrumental in developing training programs aimed at improving care for seniors, particularly in areas such as Alzheimer's care. Wise & Healthy Aging, founded in 1972, operates within the education management industry and emphasizes the importance of lifelong learning and support for older adults, reflecting a growing trend in the civic and social sector to address the needs of an aging population.",
+  "search_results": [
+    "PDL profile found for miriam caiden"
+  ],
+  "profile_enrichment": {
+    "full_name": "miriam caiden",
+    "linkedin_url": "linkedin.com/in/miriam-caiden-463aa782",
+    "industry": "education management",
+    "skills": [
+      "adult education",
+      "alzheimer's care",
+      "classroom",
+      "community outreach",
+      "curriculum design",
+      "curriculum development",
+      "educational leadership",
+      "educational technology",
+      "grant writing",
+      "instructional technology",
+      "lesson planning",
+      "nonprofit organizations",
+      "nonprofits",
+      "older adults",
+      "program development",
+      "public speaking",
+      "teacher training",
+      "teaching"
+    ],
+    "experience": [
+      {
+        "company": {
+          "name": "wise & healthy aging",
+          "size": "51-200",
+          "id": "McdbKCsBBs2i9yWCT0MqNwn3hA6U",
+          "founded": 1972,
+          "industry": "civic & social organization",
+          "industry_v2": "civic and social organizations",
+          "location": {
+            "name": "santa monica, california, united states",
+            "locality": "santa monica",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1527 4th street",
+            "address_line_2": null,
+            "postal_code": "90401",
+            "geo": "34.01,-118.48"
+          },
+          "linkedin_url": "linkedin.com/company/wise-and-healthy-aging",
+          "linkedin_id": "1110756",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "thejoyapp.com"
+        },
+        "location_names": [
+          "santa monica, california, united states"
+        ],
+        "end_date": null,
+        "start_date": "2019-10",
+        "title": {
+          "name": "master trainer and educator",
+          "class": "services",
+          "role": "education",
+          "sub_role": "primary_and_secondary",
+          "levels": []
+        },
+        "is_primary": true
+      },
+      {
+        "company": {
+          "name": "wise & healthy aging",
+          "size": "51-200",
+          "id": "McdbKCsBBs2i9yWCT0MqNwn3hA6U",
+          "founded": 1972,
+          "industry": "civic & social organization",
+          "industry_v2": "civic and social organizations",
+          "location": {
+            "name": "santa monica, california, united states",
+            "locality": "santa monica",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1527 4th street",
+            "address_line_2": null,
+            "postal_code": "90401",
+            "geo": "34.01,-118.48"
+          },
+          "linkedin_url": "linkedin.com/company/wise-and-healthy-aging",
+          "linkedin_id": "1110756",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "thejoyapp.com"
+        },
+        "location_names": [
+          "santa monica, california, united states"
+        ],
+        "end_date": null,
+        "start_date": "2018-07",
+        "title": {
+          "name": "training and education",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "wise & healthy aging",
+          "size": "51-200",
+          "id": "McdbKCsBBs2i9yWCT0MqNwn3hA6U",
+          "founded": 1972,
+          "industry": "civic & social organization",
+          "industry_v2": "civic and social organizations",
+          "location": {
+            "name": "santa monica, california, united states",
+            "locality": "santa monica",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1527 4th street",
+            "address_line_2": null,
+            "postal_code": "90401",
+            "geo": "34.01,-118.48"
+          },
+          "linkedin_url": "linkedin.com/company/wise-and-healthy-aging",
+          "linkedin_id": "1110756",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "thejoyapp.com"
+        },
+        "location_names": [
+          "santa monica, california, united states"
+        ],
+        "end_date": "2019-10",
+        "start_date": "2015-07",
+        "title": {
+          "name": "director of training and education",
+          "class": "services",
+          "role": "public_service",
+          "sub_role": "social_service",
+          "levels": [
+            "director"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "california state university los",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2004",
+        "start_date": "2002",
+        "title": {
+          "name": "adjunct instructor",
+          "class": "services",
+          "role": "education",
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "los angeles unified school district",
+          "size": "10001+",
+          "id": "3eHP1S3wMf3jNryblCe6NwlUdqh9",
+          "founded": 1853,
+          "industry": "education management",
+          "industry_v2": "education administration programs",
+          "location": {
+            "name": "los angeles, california, united states",
+            "locality": "los angeles",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "333 south beaudry avenue",
+            "address_line_2": null,
+            "postal_code": "90017",
+            "geo": "34.00,-118.21"
+          },
+          "linkedin_url": "linkedin.com/company/los-angeles-unified-school-district",
+          "linkedin_id": "157331",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "lausd.org"
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2015-06",
+        "start_date": "2000-06",
+        "title": {
+          "name": "instructor -- older adults",
+          "class": "services",
+          "role": "education",
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "chapman university",
+          "size": "501-1000",
+          "id": "AWQCQddssC9e7Yc9SsLknQztscvl",
+          "founded": 1861,
+          "industry": "higher education",
+          "industry_v2": null,
+          "location": {
+            "name": "orange, california, united states",
+            "locality": "orange",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "one university drive",
+            "address_line_2": null,
+            "postal_code": "92866",
+            "geo": "33.78,-117.77"
+          },
+          "linkedin_url": "linkedin.com/company/chapman-university",
+          "linkedin_id": "10701",
+          "facebook_url": "facebook.com/chapmanuniversity",
+          "twitter_url": "twitter.com/chapmanu",
+          "website": "chapman.edu"
+        },
+        "location_names": [
+          "manhattan beach, california, united states"
+        ],
+        "end_date": "2003",
+        "start_date": "1999",
+        "title": {
+          "name": "adjunct instructor",
+          "class": "services",
+          "role": "education",
+          "sub_role": "professor",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "melabev \u05de\u05b0\u05dc\u05b7\u05d1\u05bc\u05b5\u05d1",
+          "size": "51-200",
+          "id": "mHqy1ruSzq4dKuTfM8fUogGLrn3Y",
+          "founded": 1981,
+          "industry": "civic & social organization",
+          "industry_v2": "civic and social organizations",
+          "location": {
+            "name": "jerusalem, israel",
+            "locality": null,
+            "region": "jerusalem",
+            "metro": null,
+            "country": "israel",
+            "continent": "asia",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": "9640868",
+            "geo": null
+          },
+          "linkedin_url": "linkedin.com/company/melabev",
+          "linkedin_id": "1796804",
+          "facebook_url": "facebook.com/melabev",
+          "twitter_url": "twitter.com/melabev",
+          "website": "melabev.org"
+        },
+        "location_names": [],
+        "end_date": "1992",
+        "start_date": "1990",
+        "title": {
+          "name": "assistant coordinator",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      }
+    ],
+    "education": [
+      {
+        "school": {
+          "name": "california state university, los angeles",
+          "type": "post-secondary institution",
+          "id": "KzSO9FwztjczOI7h-Qa4og_0",
+          "location": {
+            "name": "los angeles, california, united states",
+            "locality": "los angeles",
+            "region": "california",
+            "country": "united states",
+            "continent": "north america"
+          },
+          "linkedin_url": "linkedin.com/school/california-state-university-los-angeles",
+          "facebook_url": "facebook.com/calstatela",
+          "twitter_url": "twitter.com/calstatela",
+          "linkedin_id": "16237",
+          "website": "calstatela.edu",
+          "domain": "calstatela.edu"
+        },
+        "degrees": [],
+        "start_date": "2010",
+        "end_date": "2013",
+        "majors": [
+          "paralegal",
+          "paralegal studies"
+        ],
+        "minors": [],
+        "gpa": 3.98
+      },
+      {
+        "school": {
+          "name": "the london school of economics and political science (lse)",
+          "type": "post-secondary institution",
+          "id": "1Va1le70dmAVO47d67wrEg_0",
+          "location": {
+            "name": "london, england, united kingdom",
+            "locality": "london",
+            "region": "england",
+            "country": "united kingdom",
+            "continent": "europe"
+          },
+          "linkedin_url": "linkedin.com/school/london-school-of-economics",
+          "facebook_url": "facebook.com/lseps",
+          "twitter_url": "twitter.com/lsenews",
+          "linkedin_id": "6544",
+          "website": "lse.ac.uk",
+          "domain": "lse.ac.uk"
+        },
+        "degrees": [
+          "doctor of philosophy",
+          "doctorates"
+        ],
+        "start_date": "1993",
+        "end_date": "1997",
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "usc leonard davis school of gerontology",
+          "type": "post-secondary institution",
+          "id": "JmRBsJh7rRBpSYQK2y0fMA_0",
+          "location": {
+            "name": "los angeles, california, united states",
+            "locality": "los angeles",
+            "region": "california",
+            "country": "united states",
+            "continent": "north america"
+          },
+          "linkedin_url": "linkedin.com/school/usc-leonard-davis",
+          "facebook_url": "facebook.com/usc",
+          "twitter_url": "twitter.com/usc",
+          "linkedin_id": "2659925",
+          "website": "gero.usc.edu",
+          "domain": "usc.edu"
+        },
+        "degrees": [
+          "masters"
+        ],
+        "start_date": "1989",
+        "end_date": "1990",
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "ucla",
+          "type": "post-secondary institution",
+          "id": "TIx2s50pR1mpAAy9o6ZXGg_0",
+          "location": {
+            "name": "los angeles, california, united states",
+            "locality": "los angeles",
+            "region": "california",
+            "country": "united states",
+            "continent": "north america"
+          },
+          "linkedin_url": "linkedin.com/school/ucla",
+          "facebook_url": "facebook.com/ucla",
+          "twitter_url": "twitter.com/ucla",
+          "linkedin_id": "2477",
+          "website": "ucla.edu",
+          "domain": "ucla.edu"
+        },
+        "degrees": [
+          "bachelors"
+        ],
+        "start_date": "1985",
+        "end_date": "1988",
+        "majors": [
+          "english language",
+          "english language and literature",
+          "literature"
+        ],
+        "minors": [],
+        "gpa": null
+      }
+    ],
+    "source": "pdl"
+  },
+  "evaluation": "enough_information",
+  "confidence_score": 0.7,
+  "missing_fields": [
+    "sources"
+  ],
+  "retry_count": 1
+}

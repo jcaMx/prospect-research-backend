@@ -1,0 +1,1080 @@
+{
+  "prospect_input": {
+    "name": "David Deedwania",
+    "title": "Vibrant Life Director",
+    "company": "\"The Watermark at Westwood Village",
+    "linkedin_url": "",
+    "company_website": "watermarkwestwood.com"
+  },
+  "summary": "David Deedwania is a music industry professional based in Los Angeles, California, currently serving as a coach, front desk, and operations assistant at Pikl LA. He has a diverse skill set that includes DJing, music production, and audio engineering, and he has held various roles in the entertainment sector, including as an audio engineer at Dreamscape Learn and a DJ/musician with Desi Beat Collective. David's experience spans multiple facets of the music industry, from live performance to sound design, and he has worked with notable companies such as Ubisoft and Universal Music Latino. His educational background includes a Bachelor of Science in Music from the University of Southern California, highlighting his formal training in the field. The music industry is evolving rapidly, with increasing integration of technology and live performance, and David's multifaceted expertise positions him well to navigate these changes.",
+  "search_results": [
+    "PDL profile found for david deedwania"
+  ],
+  "profile_enrichment": {
+    "full_name": "david deedwania",
+    "linkedin_url": "linkedin.com/in/david-deedwania",
+    "industry": "music",
+    "skills": [
+      "dj",
+      "electronic music",
+      "film",
+      "film composition",
+      "graphic design",
+      "higher education",
+      "live performer",
+      "lyricist",
+      "microsoft excel",
+      "microsoft office",
+      "microsoft word",
+      "music production",
+      "music theory",
+      "orchestration",
+      "photoshop",
+      "piano",
+      "powerpoint",
+      "pro tools",
+      "public speaking",
+      "research",
+      "singing",
+      "social media",
+      "songwriting",
+      "teaching",
+      "tutoring",
+      "video games"
+    ],
+    "experience": [
+      {
+        "company": {
+          "name": "pikl la",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": null,
+        "start_date": "2025-11",
+        "title": {
+          "name": "coach, front desk, operations assistant",
+          "class": "general_and_administrative",
+          "role": "operations",
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": true
+      },
+      {
+        "company": {
+          "name": "dreamscape learn",
+          "size": "51-200",
+          "id": "Cifyfs1HGevcOikP2TgqDgol5Cms",
+          "founded": 2023,
+          "industry": "higher education",
+          "industry_v2": "education",
+          "location": {
+            "name": "culver city, california, united states",
+            "locality": "culver city",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "5730 buckingham parkway",
+            "address_line_2": null,
+            "postal_code": "90230",
+            "geo": "34.00,-118.39"
+          },
+          "linkedin_url": "linkedin.com/company/dreamscape-learn",
+          "linkedin_id": "95753088",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "dreamscapelearn.com"
+        },
+        "location_names": [
+          "culver city, california, united states"
+        ],
+        "end_date": "2025-06",
+        "start_date": "2025-05",
+        "title": {
+          "name": "audio engineer",
+          "class": "services",
+          "role": "creative",
+          "sub_role": "entertainment",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "desi beat collective second song",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": null,
+        "start_date": "2025-03",
+        "title": {
+          "name": "dj / mc and live musician",
+          "class": "services",
+          "role": "creative",
+          "sub_role": "entertainment",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "discovery senior living",
+          "size": "10001+",
+          "id": "hg1IKKxTBTwT1dizj9U1wAoViYfH",
+          "founded": 1991,
+          "industry": "real estate",
+          "industry_v2": "real estate",
+          "location": {
+            "name": "bonita springs, florida, united states",
+            "locality": "bonita springs",
+            "region": "florida",
+            "metro": "cape coral, florida",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "3461 bonita bay boulevard",
+            "address_line_2": "suite 100",
+            "postal_code": "34134",
+            "geo": "26.35,-81.8"
+          },
+          "linkedin_url": "linkedin.com/company/discovery-senior-living",
+          "linkedin_id": "3637229",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "discoveryseniorliving.com"
+        },
+        "location_names": [
+          "london, england, united kingdom"
+        ],
+        "end_date": "2025-05",
+        "start_date": "2022-10",
+        "title": {
+          "name": "director of celebrations",
+          "class": "general_and_administrative",
+          "role": "advisory",
+          "sub_role": "investor",
+          "levels": [
+            "director"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "assassin's creed valhalla ubisoft",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [],
+        "end_date": "2021-11",
+        "start_date": "2021-11",
+        "title": {
+          "name": "technical score assistant",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "ecomi marvel",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2021-12",
+        "start_date": "2021-07",
+        "title": {
+          "name": "sound designer, composer",
+          "class": "services",
+          "role": "creative",
+          "sub_role": "graphic_design",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "cara cara jazz collective",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [],
+        "end_date": null,
+        "start_date": "2020-01",
+        "title": {
+          "name": "bandleader, pianist, and composer",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "the rising hawk",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2019-10",
+        "start_date": "2019-09",
+        "title": {
+          "name": "technical score assistant",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "basscannons",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2019-12",
+        "start_date": "2019-07",
+        "title": {
+          "name": "audio lead, composer",
+          "class": "services",
+          "role": "creative",
+          "sub_role": "entertainment",
+          "levels": [
+            "manager"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "wave",
+          "size": "51-200",
+          "id": "fxfGCrZVTqtZxvQXS04LpAX1C4UM",
+          "founded": 2016,
+          "industry": "computer software",
+          "industry_v2": "technology, information and media",
+          "location": {
+            "name": "los angeles, california, united states",
+            "locality": "los angeles",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": "90034",
+            "geo": "34.00,-118.21"
+          },
+          "linkedin_url": "linkedin.com/company/thewavexr",
+          "linkedin_id": "14973934",
+          "facebook_url": "facebook.com/thewavexr",
+          "twitter_url": "twitter.com/thewavexr",
+          "website": "wavexr.com"
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2019-06",
+        "start_date": "2019-06",
+        "title": {
+          "name": "guest dj",
+          "class": "services",
+          "role": "creative",
+          "sub_role": "entertainment",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "opal",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2019-05",
+        "start_date": "2019-01",
+        "title": {
+          "name": "audio lead, composer",
+          "class": "services",
+          "role": "creative",
+          "sub_role": "entertainment",
+          "levels": [
+            "manager"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "ollie vr",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2019-05",
+        "start_date": "2018-08",
+        "title": {
+          "name": "audio lead, composer",
+          "class": "services",
+          "role": "creative",
+          "sub_role": "entertainment",
+          "levels": [
+            "manager"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "chrysalis",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2018-10",
+        "start_date": "2018-01",
+        "title": {
+          "name": "audio lead, composer",
+          "class": "services",
+          "role": "creative",
+          "sub_role": "entertainment",
+          "levels": [
+            "manager"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "zya (acquired by google)",
+          "size": "11-50",
+          "id": "xMpYWCS1IBYmeiCACrdCFwRawSUc",
+          "founded": 2014,
+          "industry": "music",
+          "industry_v2": "musicians",
+          "location": {
+            "name": "calabasas, california, united states",
+            "locality": "calabasas",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "23679 calabasas road",
+            "address_line_2": "#739",
+            "postal_code": "91302",
+            "geo": "34.12,-118.69"
+          },
+          "linkedin_url": "linkedin.com/company/zya",
+          "linkedin_id": "432327",
+          "facebook_url": null,
+          "twitter_url": "twitter.com/zya",
+          "website": "zyamusic.com"
+        },
+        "location_names": [
+          "calabasas, california, united states"
+        ],
+        "end_date": "2017-12",
+        "start_date": "2017-11",
+        "title": {
+          "name": "transcriber",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "8812 productions original music numbers",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2017-11",
+        "start_date": "2017-08",
+        "title": {
+          "name": "composer, lyricist, songwriter for 'the lumberjacks'",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "santiago",
+          "size": "1-10",
+          "id": "I2CfbFjzcXt5Pfi3AXuQ7g5gkfTk",
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": "linkedin.com/company/santiago",
+          "linkedin_id": "3811297",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2017-05",
+        "start_date": "2017-01",
+        "title": {
+          "name": "audio lead, composer",
+          "class": "services",
+          "role": "creative",
+          "sub_role": "entertainment",
+          "levels": [
+            "manager"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "the delivery david w crane",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2017-08",
+        "start_date": "2016-08",
+        "title": {
+          "name": "composer",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "adidas",
+          "size": "10001+",
+          "id": "8qBaVCGPU7jqJAeZUuInXQRRGeAb",
+          "founded": 1949,
+          "industry": "sporting goods",
+          "industry_v2": "sporting goods manufacturing",
+          "location": {
+            "name": "herzogenaurach, bavaria, germany",
+            "locality": "herzogenaurach",
+            "region": "bavaria",
+            "metro": null,
+            "country": "germany",
+            "continent": "europe",
+            "street_address": "1 adi-dassler-strasse",
+            "address_line_2": null,
+            "postal_code": "91074",
+            "geo": "49.56,10.88"
+          },
+          "linkedin_url": "linkedin.com/company/adidas",
+          "linkedin_id": "3748",
+          "facebook_url": null,
+          "twitter_url": "twitter.com/adidascareers",
+          "website": "adidas-group.com"
+        },
+        "location_names": [
+          "santa monica, california, united states"
+        ],
+        "end_date": "2018-11",
+        "start_date": "2016-03",
+        "title": {
+          "name": "retail professional - adidas sports performance store, santa monica",
+          "class": "services",
+          "role": "hospitality",
+          "sub_role": "retail",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "sacred tiger music publishing",
+          "size": "1-10",
+          "id": "9BtpzaaKV3GbxLoWTEBlMQhfGqgS",
+          "founded": 2009,
+          "industry": "entertainment",
+          "industry_v2": "entertainment providers",
+          "location": {
+            "name": "santa monica, california, united states",
+            "locality": "santa monica",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": "90404",
+            "geo": "34.01,-118.48"
+          },
+          "linkedin_url": "linkedin.com/company/sacred-tiger-music-publishing",
+          "linkedin_id": "3676079",
+          "facebook_url": "facebook.com/kraftengelmanagement",
+          "twitter_url": null,
+          "website": "sacredtiger.com"
+        },
+        "location_names": [
+          "santa monica, california, united states"
+        ],
+        "end_date": "2016-03",
+        "start_date": "2016-02",
+        "title": {
+          "name": "music intern",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": [
+            "training"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "remote control productions, inc.",
+          "size": "11-50",
+          "id": "ofFALbIps3vXMg16QnrogwTwvete",
+          "founded": null,
+          "industry": "entertainment",
+          "industry_v2": "movies and sound recording",
+          "location": {
+            "name": "santa monica, california, united states",
+            "locality": "santa monica",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1547 14th steet",
+            "address_line_2": null,
+            "postal_code": "90404",
+            "geo": "34.01,-118.48"
+          },
+          "linkedin_url": "linkedin.com/company/remote-control-productions-inc.",
+          "linkedin_id": "15535761",
+          "facebook_url": "facebook.com/hanszimmerlive",
+          "twitter_url": null,
+          "website": "hanszimmerlive.com"
+        },
+        "location_names": [
+          "santa monica, california, united states"
+        ],
+        "end_date": "2016-02",
+        "start_date": "2016-01",
+        "title": {
+          "name": "music intern",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": [
+            "training"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "inner activity",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2016-08",
+        "start_date": "2015-09",
+        "title": {
+          "name": "audio lead, composer",
+          "class": "services",
+          "role": "creative",
+          "sub_role": "entertainment",
+          "levels": [
+            "manager"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "gear frontier",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2016-06",
+        "start_date": "2015-04",
+        "title": {
+          "name": "audio lead, composer",
+          "class": "services",
+          "role": "creative",
+          "sub_role": "entertainment",
+          "levels": [
+            "manager"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "creative control",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2015-05",
+        "start_date": "2015-01",
+        "title": {
+          "name": "music supervisor",
+          "class": "general_and_administrative",
+          "role": "operations",
+          "sub_role": null,
+          "levels": [
+            "manager"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "maker studios inc (acquired by disney)",
+          "size": "501-1000",
+          "id": "FaJSCz8IvosmNoe6BU1GVgWVm4pv",
+          "founded": 2009,
+          "industry": "entertainment",
+          "industry_v2": "entertainment providers",
+          "location": {
+            "name": "glendale, california, united states",
+            "locality": "glendale",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1200 grand central avenue",
+            "address_line_2": null,
+            "postal_code": "91201",
+            "geo": "34.15,-118.26"
+          },
+          "linkedin_url": "linkedin.com/company/maker-studios-inc",
+          "linkedin_id": "2125787",
+          "facebook_url": "facebook.com/makerstudios",
+          "twitter_url": "twitter.com/makerstudios",
+          "website": "makerstudios.com"
+        },
+        "location_names": [
+          "culver city, california, united states"
+        ],
+        "end_date": "2014-08",
+        "start_date": "2014-06",
+        "title": {
+          "name": "music production intern",
+          "class": "services",
+          "role": "creative",
+          "sub_role": "entertainment",
+          "levels": [
+            "training"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "universal music latino (uml)",
+          "size": "51-200",
+          "id": "0aBHwqqwqD0gCqDr5W5PBQ8n5gj7",
+          "founded": 2008,
+          "industry": "music",
+          "industry_v2": "musicians",
+          "location": {
+            "name": "miami, florida, united states",
+            "locality": "miami",
+            "region": "florida",
+            "metro": "miami, florida",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "404 washington avenue",
+            "address_line_2": "suite 800",
+            "postal_code": "33139",
+            "geo": "25.83,-80.16"
+          },
+          "linkedin_url": "linkedin.com/company/universal-music-latin-entertainment",
+          "linkedin_id": "3754997",
+          "facebook_url": "facebook.com/universalmusica",
+          "twitter_url": null,
+          "website": "universalmusica.com"
+        },
+        "location_names": [
+          "woodland hills, california, united states"
+        ],
+        "end_date": "2013-08",
+        "start_date": "2013-07",
+        "title": {
+          "name": "digital music intern",
+          "class": "services",
+          "role": "creative",
+          "sub_role": "entertainment",
+          "levels": [
+            "training"
+          ]
+        },
+        "is_primary": false
+      }
+    ],
+    "education": [
+      {
+        "school": {
+          "name": "university of southern california",
+          "type": "post-secondary institution",
+          "id": "Fwbxkddgx4387FAS5DtnFA_0",
+          "location": {
+            "name": "los angeles, california, united states",
+            "locality": "los angeles",
+            "region": "california",
+            "country": "united states",
+            "continent": "north america"
+          },
+          "linkedin_url": "linkedin.com/school/university-of-southern-california",
+          "facebook_url": "facebook.com/usc",
+          "twitter_url": "twitter.com/usc",
+          "linkedin_id": "3084",
+          "website": "usc.edu",
+          "domain": "usc.edu"
+        },
+        "degrees": [
+          "bachelor of science",
+          "bachelors"
+        ],
+        "start_date": "2011-01",
+        "end_date": "2015",
+        "majors": [
+          "music"
+        ],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "edison - computech high",
+          "type": null,
+          "id": null,
+          "location": null,
+          "linkedin_url": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "linkedin_id": null,
+          "website": null,
+          "domain": null
+        },
+        "degrees": [],
+        "start_date": "2007",
+        "end_date": "2011",
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "edison - computech high school",
+          "type": null,
+          "id": null,
+          "location": null,
+          "linkedin_url": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "linkedin_id": null,
+          "website": null,
+          "domain": null
+        },
+        "degrees": [],
+        "start_date": "2007-01",
+        "end_date": "2011",
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "university of southern california",
+          "type": "post-secondary institution",
+          "id": "Fwbxkddgx4387FAS5DtnFA_0",
+          "location": {
+            "name": "los angeles, california, united states",
+            "locality": "los angeles",
+            "region": "california",
+            "country": "united states",
+            "continent": "north america"
+          },
+          "linkedin_url": "linkedin.com/school/university-of-southern-california",
+          "facebook_url": "facebook.com/usc",
+          "twitter_url": "twitter.com/usc",
+          "linkedin_id": "3084",
+          "website": "usc.edu",
+          "domain": "usc.edu"
+        },
+        "degrees": [],
+        "start_date": null,
+        "end_date": "2015",
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "edison high",
+          "type": "post-secondary institution",
+          "id": null,
+          "location": null,
+          "linkedin_url": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "linkedin_id": null,
+          "website": null,
+          "domain": null
+        },
+        "degrees": [],
+        "start_date": null,
+        "end_date": "2011",
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "edison - computech high school",
+          "type": null,
+          "id": null,
+          "location": null,
+          "linkedin_url": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "linkedin_id": null,
+          "website": null,
+          "domain": null
+        },
+        "degrees": [],
+        "start_date": null,
+        "end_date": null,
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "edison high",
+          "type": "post-secondary institution",
+          "id": null,
+          "location": null,
+          "linkedin_url": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "linkedin_id": null,
+          "website": null,
+          "domain": null
+        },
+        "degrees": [],
+        "start_date": null,
+        "end_date": null,
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "edison high school",
+          "type": "post-secondary institution",
+          "id": "vvsoZvFzWO1T1tKkxWOUmg_0",
+          "location": null,
+          "linkedin_url": "linkedin.com/school/edison-high-school-09",
+          "facebook_url": null,
+          "twitter_url": null,
+          "linkedin_id": "34215305",
+          "website": "edison.k12.nj.us",
+          "domain": "edison.k12.nj.us"
+        },
+        "degrees": [],
+        "start_date": null,
+        "end_date": null,
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      }
+    ],
+    "source": "pdl"
+  },
+  "evaluation": "enough_information",
+  "confidence_score": 0.7,
+  "missing_fields": [
+    "sources"
+  ],
+  "retry_count": 1
+}

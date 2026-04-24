@@ -1,0 +1,533 @@
+{
+  "prospect_input": {
+    "name": "Charles Hollins",
+    "title": "Founder",
+    "company": "Digital Mixology",
+    "linkedin_url": "https://www.linkedin.com/in/charleshollins/",
+    "company_website": "digitalmixology.com"
+  },
+  "summary": "Charles Hollins is the founder and lead AI consultant at Digital Mixology, a company based in Los Angeles, California, that specializes in online media. With a strong background in digital strategy, content management, and analytics, Hollins leverages his expertise to enhance digital entertainment and e-learning experiences. His extensive skill set includes A/B testing, agile methodologies, and user experience design, which are crucial in the rapidly evolving online media landscape. Notably, the online media industry is increasingly focusing on integrating AI technologies to optimize content delivery and user engagement, positioning companies like Digital Mixology at the forefront of this transformation.",
+  "search_results": [
+    "PDL profile found for charles hollins"
+  ],
+  "profile_enrichment": {
+    "full_name": "charles hollins",
+    "linkedin_url": "linkedin.com/in/charleshollins",
+    "industry": "online media",
+    "skills": [
+      "a/b testing",
+      "agile methodologies",
+      "analytics",
+      "cms",
+      "content management systems",
+      "content strategy",
+      "course development",
+      "course management systems",
+      "creative direction",
+      "digital entertainment",
+      "digital media",
+      "digital strategy",
+      "e learning",
+      "email marketing",
+      "entertainment",
+      "film production",
+      "gamification",
+      "information architecture",
+      "instructional design",
+      "integrated marketing",
+      "internationalization",
+      "mobile content",
+      "mobile devices",
+      "mobile technology",
+      "monetization",
+      "multimedia",
+      "online advertising",
+      "online marketing",
+      "product development",
+      "product management",
+      "project management",
+      "screenwriting",
+      "scrum",
+      "seo",
+      "social media",
+      "social media marketing",
+      "social networking",
+      "storytelling",
+      "transmedia storytelling",
+      "university teaching",
+      "user experience",
+      "user experience design",
+      "web application design",
+      "web content",
+      "web design",
+      "web development"
+    ],
+    "experience": [
+      {
+        "company": {
+          "name": "digital mixology",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": null,
+        "start_date": "2022-12",
+        "title": {
+          "name": "founder & lead ai consultant",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": "data_science",
+          "levels": []
+        },
+        "is_primary": true
+      },
+      {
+        "company": {
+          "name": "blue angels youth ski and snowboard program",
+          "size": "1-10",
+          "id": "rw3W3IHeWemXEWOGL5gSRQutJNMf",
+          "founded": 1992,
+          "industry": "sports",
+          "industry_v2": "spectator sports",
+          "location": {
+            "name": "del mar, california, united states",
+            "locality": "del mar",
+            "region": "california",
+            "metro": "san diego, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "910 camino",
+            "address_line_2": "suite f",
+            "postal_code": "92014",
+            "geo": "32.96,-117.25"
+          },
+          "linkedin_url": "linkedin.com/company/blue-angels-youth-ski-and-snowboard-program",
+          "linkedin_id": "1206593",
+          "facebook_url": "facebook.com/blueangelsnow",
+          "twitter_url": "twitter.com/blueangelsnow",
+          "website": "blueangelsnow.com"
+        },
+        "location_names": [
+          "wrightwood, california, united states"
+        ],
+        "end_date": "2023-03",
+        "start_date": "2021-01",
+        "title": {
+          "name": "snowboard coach",
+          "class": "services",
+          "role": "health",
+          "sub_role": "fitness",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "mammoth mountain",
+          "size": "1001-5000",
+          "id": "gdHQzSWHB3JKA09xPrY9KAThFESA",
+          "founded": 1953,
+          "industry": "leisure, travel & tourism",
+          "industry_v2": "travel arrangements",
+          "location": {
+            "name": "mammoth lakes, california, united states",
+            "locality": "mammoth lakes",
+            "region": "california",
+            "metro": null,
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "10001 minaret road",
+            "address_line_2": null,
+            "postal_code": "93546",
+            "geo": "37.60,-118.91"
+          },
+          "linkedin_url": "linkedin.com/company/mammoth-mountain-ski-area",
+          "linkedin_id": "23074",
+          "facebook_url": "facebook.com/mammothmountain",
+          "twitter_url": "twitter.com/mammothmountain",
+          "website": "mammothresorts.com"
+        },
+        "location_names": [
+          "mammoth lakes, california, united states"
+        ],
+        "end_date": "2017-07",
+        "start_date": "2017-04",
+        "title": {
+          "name": "ski and snowboard instructor",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "vendasta matchcraft",
+          "size": "51-200",
+          "id": "ukpQsuy9ih5X45xCi3HTpABkuhVR",
+          "founded": 1998,
+          "industry": "internet",
+          "industry_v2": "technology, information and internet",
+          "location": {
+            "name": "united states",
+            "locality": null,
+            "region": null,
+            "metro": null,
+            "country": "united states",
+            "continent": "north america",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": null,
+            "geo": null
+          },
+          "linkedin_url": "linkedin.com/company/matchcraft",
+          "linkedin_id": "93167",
+          "facebook_url": "facebook.com/matchcraft.page",
+          "twitter_url": "twitter.com/matchcraft",
+          "website": "matchcraft.com"
+        },
+        "location_names": [
+          "santa monica, california, united states",
+          "santa ana, california, united states"
+        ],
+        "end_date": "2016-09",
+        "start_date": "2014-03",
+        "title": {
+          "name": "product manager",
+          "class": "research_and_development",
+          "role": "product",
+          "sub_role": "product_management",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "university of southern california",
+          "size": "10001+",
+          "id": "U8VzED48CHTwIRDBrrJO6Qv19wDg",
+          "founded": 1880,
+          "industry": "research",
+          "industry_v2": null,
+          "location": {
+            "name": "los angeles, california, united states",
+            "locality": "los angeles",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "3551 trousdale parkway",
+            "address_line_2": null,
+            "postal_code": "90089",
+            "geo": "34.00,-118.21"
+          },
+          "linkedin_url": "linkedin.com/company/university-of-southern-california",
+          "linkedin_id": "3084",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "usc.edu"
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2015-03",
+        "start_date": "2013-03",
+        "title": {
+          "name": "part-time faculty, school of cinematic arts",
+          "class": "services",
+          "role": "education",
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "digital ensight",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2015-12",
+        "start_date": "2011-09",
+        "title": {
+          "name": "digital strategist",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "fox interactive media",
+          "size": "1001-5000",
+          "id": "k6dCYdkx0pSyyITDOSuJhQvW0Hd7",
+          "founded": 2013,
+          "industry": "internet",
+          "industry_v2": "technology, information and internet",
+          "location": {
+            "name": "dallas, texas, united states",
+            "locality": "dallas",
+            "region": "texas",
+            "metro": "dallas, texas",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "5307 east mockingbird lane 500",
+            "address_line_2": null,
+            "postal_code": "75206",
+            "geo": "32.80,-96.75"
+          },
+          "linkedin_url": "linkedin.com/company/fox-interactive-media",
+          "linkedin_id": "2073",
+          "facebook_url": null,
+          "twitter_url": "twitter.com/adtechmedia",
+          "website": "adtechmediasales.com"
+        },
+        "location_names": [
+          "beverly hills, california, united states"
+        ],
+        "end_date": "2011-07",
+        "start_date": "2010-08",
+        "title": {
+          "name": "product manager, online marketing",
+          "class": "research_and_development",
+          "role": "product",
+          "sub_role": "product_management",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "myspace",
+          "size": "201-500",
+          "id": "nBwB5jGKaePCtBOpA2p1JQSfVKmR",
+          "founded": 2004,
+          "industry": "internet",
+          "industry_v2": "technology, information and internet",
+          "location": {
+            "name": "beverly hills, california, united states",
+            "locality": "beverly hills",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "407 north maple drive",
+            "address_line_2": null,
+            "postal_code": "90210",
+            "geo": "34.07,-118.39"
+          },
+          "linkedin_url": "linkedin.com/company/myspace",
+          "linkedin_id": "2070",
+          "facebook_url": "facebook.com/myspace",
+          "twitter_url": "twitter.com/myspace",
+          "website": "myspace.com"
+        },
+        "location_names": [
+          "beverly hills, california, united states"
+        ],
+        "end_date": "2010-08",
+        "start_date": "2007-11",
+        "title": {
+          "name": "product manager, content and monetization",
+          "class": "sales_and_marketing",
+          "role": "marketing",
+          "sub_role": "content",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "myspace",
+          "size": "201-500",
+          "id": "nBwB5jGKaePCtBOpA2p1JQSfVKmR",
+          "founded": 2004,
+          "industry": "internet",
+          "industry_v2": "technology, information and internet",
+          "location": {
+            "name": "beverly hills, california, united states",
+            "locality": "beverly hills",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "407 north maple drive",
+            "address_line_2": null,
+            "postal_code": "90210",
+            "geo": "34.07,-118.39"
+          },
+          "linkedin_url": "linkedin.com/company/myspace",
+          "linkedin_id": "2070",
+          "facebook_url": "facebook.com/myspace",
+          "twitter_url": "twitter.com/myspace",
+          "website": "myspace.com"
+        },
+        "location_names": [
+          "santa monica, california, united states"
+        ],
+        "end_date": "2007-11",
+        "start_date": "2005-08",
+        "title": {
+          "name": "software developer",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "university of southern california",
+          "size": "10001+",
+          "id": "U8VzED48CHTwIRDBrrJO6Qv19wDg",
+          "founded": 1880,
+          "industry": "research",
+          "industry_v2": null,
+          "location": {
+            "name": "los angeles, california, united states",
+            "locality": "los angeles",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "3551 trousdale parkway",
+            "address_line_2": null,
+            "postal_code": "90089",
+            "geo": "34.00,-118.21"
+          },
+          "linkedin_url": "linkedin.com/company/university-of-southern-california",
+          "linkedin_id": "3084",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "usc.edu"
+        },
+        "location_names": [],
+        "end_date": "2005-09",
+        "start_date": "2003-09",
+        "title": {
+          "name": "lecturer, viterbi school of engineering",
+          "class": "services",
+          "role": "education",
+          "sub_role": "professor",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "mountain high ski resort",
+          "size": "501-1000",
+          "id": "n1IbRHTXyqUyJDXtveHrOgIrv8wW",
+          "founded": 1972,
+          "industry": "recreational facilities and services",
+          "industry_v2": "recreational facilities",
+          "location": {
+            "name": "wrightwood, california, united states",
+            "locality": "wrightwood",
+            "region": "california",
+            "metro": "riverside, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "24510 highway 2",
+            "address_line_2": "po box 3010",
+            "postal_code": "92397",
+            "geo": "34.35,-117.61"
+          },
+          "linkedin_url": "linkedin.com/company/mountain-high-ski-resort",
+          "linkedin_id": "747773",
+          "facebook_url": "facebook.com/mthigh",
+          "twitter_url": "twitter.com/mthigh",
+          "website": "mthigh.com"
+        },
+        "location_names": [
+          "wrightwood, california, united states"
+        ],
+        "end_date": "2020-02",
+        "start_date": "2000-11",
+        "title": {
+          "name": "ski and snowboard instructor",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "university of california, los angeles",
+          "size": "10001+",
+          "id": "LTQlWowJnUdHedD6xRGOPQ7upY3c",
+          "founded": 1919,
+          "industry": "higher education",
+          "industry_v2": null,
+          "location": {
+            "name": "los angeles, california, united states",
+            "locality": "los angeles",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "405 hilgard avenue",
+            "address_line_2": null,
+            "postal_code": "90095",
+            "geo": "34.00,-118.21"
+          },
+          "linkedin_url": "linkedin.com/company/ucla",
+          "linkedin_id": "2477",
+          "facebook_url": "facebook.com/uclavcfund",
+          "twitter_url": "twitter.com/uclavcfund",
+          "website": "ph.ucla.edu"
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2018-08",
+        "start_date": "1994-09",
+        "title": {
+          "name": "instructor",
+          "class": "services",
+          "role": "education",
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      }
+    ],
+    "education": [],
+    "source": "pdl"
+  },
+  "evaluation": "enough_information",
+  "confidence_score": 0.7,
+  "missing_fields": [
+    "sources"
+  ],
+  "retry_count": 1
+}

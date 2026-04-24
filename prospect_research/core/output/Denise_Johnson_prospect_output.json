@@ -1,0 +1,31 @@
+{
+  "prospect_input": {
+    "name": "Denise Johnson",
+    "title": "Long Term Care Ombudsman",
+    "company": "Wise & Healthy Aging",
+    "linkedin_url": "https://www.linkedin.com/in/denise-johnson-1692262a9/\",     ",
+    "company_website": ""
+  },
+  "summary": "Denise Johnson is a Long Term Care Ombudsman at WISE & Healthy Aging, a nonprofit organization based in Santa Monica, California, that focuses on improving the quality of life for older adults through advocacy and support services. The organization operates a Long Term Care Ombudsman Program, which provides direct assistance to clients in memory care and coordinates care with clinical staff and families. Notably, the program highlights the challenges faced by families, such as unexpected notices for relocation from care facilities, and emphasizes the need for increased funding for Adult Protective Services and long-term care initiatives, as noted by industry experts like Lisa Nerenberg from the California Elder Justice Coalition.",
+  "search_results": [
+    "PDL enrichment failed: 404 Client Error: NOT FOUND for url: https://api.peopledatalabs.com/v5/person/enrich?api_key=4985f6057b3c8564638ee50cd39f6094b99806581231c31c7ffc0ec56838db87&profile=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fdenise-johnson-1692262a9%2F%22%2C+++++&name=Denise+Johnson&company=Wise+%26+Healthy+Aging&title=Long+Term+Care+Ombudsman",
+    "Denise Johnson. Council on Aging (COA) West Chester University of Pennsylvania. Santa Rosa, California, United States.",
+    "WISE & Healthy Aging. Los Angeles City and County. LTC Ombudsman Program. 1527 - 4th Street, 2nd Floor. Santa Monica, CA 90401. Rachel Tate, Coordinator. (310) ...",
+    "Many families are surprised to receive a 30-day notice that their loved one must move out of independent living, assisted living, or memory care ...",
+    "Lisa Nerenberg with the California Elder Justice Coalition described the need to increase funding to Adult Protective Services (APS) and the Long Term Care.",
+    "... Long Term Care Ombudsman program here in our office at WISE and Healthy Aging. Our Ombudsman program is always welcome to new volunteers and ...",
+    "Direct service assistance to memory care clients. Coordination of care with Clinical staff and client families.",
+    "Denise Johnson. Council on Aging (COA) West Chester University of Pennsylvania. Santa Rosa, California, United States.",
+    "WISE & Healthy Aging. Los Angeles City and County. LTC Ombudsman Program. 1527 - 4th Street, 2nd Floor. Santa Monica, CA 90401. Rachel Tate, Coordinator. (310) ...",
+    "Many families are surprised to receive a 30-day notice that their loved one must move out of independent living, assisted living, or memory care ...",
+    "Lisa Nerenberg with the California Elder Justice Coalition described the need to increase funding to Adult Protective Services (APS) and the Long Term Care.",
+    "... Long Term Care Ombudsman program here in our office at WISE and Healthy Aging. Our Ombudsman program is always welcome to new volunteers and ..."
+  ],
+  "profile_enrichment": null,
+  "evaluation": "retry",
+  "confidence_score": 0.6,
+  "missing_fields": [
+    "linkedin"
+  ],
+  "retry_count": 3
+}

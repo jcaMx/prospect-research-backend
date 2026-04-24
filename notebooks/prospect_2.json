@@ -1,0 +1,30 @@
+{
+  "prospect_input": {
+    "name": "Chelsey  Engerran-Singh",
+    "title": "Activities & Volunteer Coordinator",
+    "company": "Sunrise Senior Living",
+    "linkedin_url": "",
+    "company_website": "sunriseseniorliving.com"
+  },
+  "summary": "Chelsey Engerran-Singh is currently employed as an Activities & Volunteer Coordinator at Sunrise Senior Living in Beverly Hills, CA. Her role involves organizing activities and volunteer opportunities for residents, contributing to their engagement and well-being. Despite attempts to gather additional information through an API, the request for enrichment data returned a 404 error, indicating that the requested resource was not found. Engerran-Singh has been active on social media, sharing posts related to her work and experiences over the past year.",
+  "search_results": [
+    "PDL enrichment failed: 404 Client Error: NOT FOUND for url: https://api.peopledatalabs.com/v5/person/enrich?api_key=4985f6057b3c8564638ee50cd39f6094b99806581231c31c7ffc0ec56838db87&name=Chelsey++Engerran-Singh&company=Sunrise+Senior+Living&title=Activities+%26+Volunteer+Coordinator&company_domain=sunriseseniorliving.com",
+    "Chelsey Engerran-Singh's Post. View profile for Chelsey Engerran-Singh \u00b7 Chelsey Engerran-Singh. Activities & Volunteer Coordinator at Sunrise Senior Living.",
+    "Chelsey Engerran-Singh's Post. View profile for Chelsey Engerran-Singh \u00b7 Chelsey Engerran-Singh. Activities & Volunteer Coordinator at Sunrise Senior Living. 1y.",
+    "Chelsey Engerran-Singh's Post. View profile for Chelsey Engerran-Singh \u00b7 Chelsey Engerran-Singh. Activities & Volunteer Coordinator at Sunrise Senior Living.",
+    "Chelsey Engerran-Singh. Activities & Volunteer Coordinator at Sunrise Senior Living. Beverly Hills, CA. Sunrise Senior Living ...",
+    "Chelsey Engerran-Singh. Activities & Volunteer Coordinator at Sunrise Senior Living. Beverly Hills, CA. Sunrise Senior Living ...",
+    "Chelsey Engerran-Singh's Post. View profile for Chelsey Engerran-Singh \u00b7 Chelsey Engerran-Singh. Activities & Volunteer Coordinator at Sunrise Senior Living.",
+    "Chelsey Engerran-Singh's Post. View profile for Chelsey Engerran-Singh \u00b7 Chelsey Engerran-Singh. Activities & Volunteer Coordinator at Sunrise Senior Living. 1y.",
+    "Chelsey Engerran-Singh's Post. View profile for Chelsey Engerran-Singh \u00b7 Chelsey Engerran-Singh. Activities & Volunteer Coordinator at Sunrise Senior Living.",
+    "Chelsey Engerran-Singh. Activities & Volunteer Coordinator at Sunrise Senior Living. Beverly Hills, CA. Sunrise Senior Living ...",
+    "Chelsey Engerran-Singh. Activities & Volunteer Coordinator at Sunrise Senior Living. Beverly Hills, CA. Sunrise Senior Living ..."
+  ],
+  "profile_enrichment": null,
+  "evaluation": "retry",
+  "confidence_score": 0.6,
+  "missing_fields": [
+    "linkedin"
+  ],
+  "retry_count": 3
+}

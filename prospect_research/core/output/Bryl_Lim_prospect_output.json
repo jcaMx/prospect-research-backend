@@ -1,0 +1,452 @@
+{
+  "prospect_input": {
+    "name": "Bryl Lim",
+    "title": "Principal AI Engineer",
+    "company": "Standard Chartered",
+    "linkedin_url": "https://www.linkedin.com/in/bryllim/",
+    "company_website": "sc.com"
+  },
+  "summary": "Bryl Lim is a Principal AI Engineer at Standard Chartered, a major banking institution headquartered in London, England. In this role, he focuses on leveraging artificial intelligence solutions to enhance the bank's operations and services. Standard Chartered is known for its global presence and commitment to innovation in the banking sector, particularly in integrating advanced technologies like AI and cloud computing to optimize processes and improve customer experiences. Bryl's extensive skill set includes expertise in software development, cloud computing, and agile methodologies, positioning him as a key player in the evolving landscape of banking technology. His previous experience includes roles at Cambridge University Press & Assessment and various IT companies, highlighting his strong background in both finance and technology.",
+  "search_results": [
+    "PDL profile found for bryl lim"
+  ],
+  "profile_enrichment": {
+    "full_name": "bryl lim",
+    "linkedin_url": "linkedin.com/in/bryllim",
+    "industry": "banking",
+    "skills": [
+      "adobe illustrator",
+      "adobe photoshop",
+      "adobe premiere pro",
+      "agile methodologies",
+      "ai solutions",
+      "amazon web services",
+      "angularjs",
+      "artificial intelligence",
+      "azure devops server",
+      "back end web development",
+      "bootstrap",
+      "c (programming language)",
+      "c#",
+      "c++",
+      "cascading style sheets",
+      "cloud computing",
+      "continuous integration and continuous delivery",
+      "database design",
+      "firebase",
+      "front end development",
+      "full stack development",
+      "generative ai",
+      "graph databases",
+      "graphic design",
+      "html",
+      "java",
+      "javascript",
+      "kyc verification",
+      "laravel",
+      "leadership",
+      "microsoft office",
+      "microsoft power platform",
+      "mongodb",
+      "mysql",
+      "n8n",
+      "next.js",
+      "node.js",
+      "php",
+      "postgresql",
+      "process optimization",
+      "project management",
+      "prompt engineering",
+      "public speaking",
+      "python",
+      "react native",
+      "react.js",
+      "retrieval augmented generation",
+      "sap cdc",
+      "sap erp",
+      "skilled multi tasker",
+      "software architecture",
+      "software development",
+      "software solution architecture",
+      "solution architecture",
+      "spring boot",
+      "sql",
+      "sumo logic",
+      "swift",
+      "systems analysis",
+      "tortoise svn",
+      "typescript",
+      "user experience",
+      "user interface design",
+      "video editing",
+      "vue.js",
+      "web development",
+      "web scraping"
+    ],
+    "experience": [
+      {
+        "company": {
+          "name": "standard chartered",
+          "size": "10001+",
+          "id": "BRaosjiZ51uw4t9FCBydcAIclAV4",
+          "founded": null,
+          "industry": "banking",
+          "industry_v2": "banking",
+          "location": {
+            "name": "london, england, united kingdom",
+            "locality": "london",
+            "region": "england",
+            "metro": null,
+            "country": "united kingdom",
+            "continent": "europe",
+            "street_address": "1 basinghall avenue",
+            "address_line_2": null,
+            "postal_code": "ec2v 5dd",
+            "geo": "51.51,-0.12"
+          },
+          "linkedin_url": "linkedin.com/company/standardchartered",
+          "linkedin_id": "2235",
+          "facebook_url": "facebook.com/standardchartered",
+          "twitter_url": "twitter.com/stanchart",
+          "website": "sc.com"
+        },
+        "location_names": [],
+        "end_date": null,
+        "start_date": "2025-08",
+        "title": {
+          "name": "principal ai engineer",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": "data_science",
+          "levels": []
+        },
+        "is_primary": true
+      },
+      {
+        "company": {
+          "name": "cambridge university press & assessment",
+          "size": "5001-10000",
+          "id": "GuwPaD3IW0r9GTPT4ijOZwV9pM3P",
+          "founded": 1534,
+          "industry": "education management",
+          "industry_v2": "education",
+          "location": {
+            "name": "cambridge, england, united kingdom",
+            "locality": "cambridge",
+            "region": "england",
+            "metro": null,
+            "country": "united kingdom",
+            "continent": "europe",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": null,
+            "geo": "52.19,0.10"
+          },
+          "linkedin_url": "linkedin.com/company/cambridge-assessment",
+          "linkedin_id": "162868",
+          "facebook_url": "facebook.com/cambridgeassessment",
+          "twitter_url": "twitter.com/cam_assessment",
+          "website": "cambridgeassessment.org.uk"
+        },
+        "location_names": [
+          "makati city, mak, philippines"
+        ],
+        "end_date": "2025-08",
+        "start_date": "2025-02",
+        "title": {
+          "name": "ai ops engineer",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": "data_science",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "cambridge university press & assessment",
+          "size": "5001-10000",
+          "id": "GuwPaD3IW0r9GTPT4ijOZwV9pM3P",
+          "founded": 1534,
+          "industry": "education management",
+          "industry_v2": "education",
+          "location": {
+            "name": "cambridge, england, united kingdom",
+            "locality": "cambridge",
+            "region": "england",
+            "metro": null,
+            "country": "united kingdom",
+            "continent": "europe",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": null,
+            "geo": "52.19,0.10"
+          },
+          "linkedin_url": "linkedin.com/company/cambridge-assessment",
+          "linkedin_id": "162868",
+          "facebook_url": "facebook.com/cambridgeassessment",
+          "twitter_url": "twitter.com/cam_assessment",
+          "website": "cambridgeassessment.org.uk"
+        },
+        "location_names": [
+          "makati city, mak, philippines"
+        ],
+        "end_date": "2025-02",
+        "start_date": "2024-07",
+        "title": {
+          "name": "senior full stack developer",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": "web",
+          "levels": [
+            "senior"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "pocketdevs",
+          "size": "11-50",
+          "id": "WNDaELCJimxTNPa3OUHS7w3p3hxj",
+          "founded": 2020,
+          "industry": "information technology and services",
+          "industry_v2": "it services and it consulting",
+          "location": {
+            "name": "mandaluyong cpo, metro manila, philippines",
+            "locality": "mandaluyong cpo",
+            "region": "metro manila",
+            "metro": null,
+            "country": "philippines",
+            "continent": "asia",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": "1550",
+            "geo": "14.59,121.03"
+          },
+          "linkedin_url": "linkedin.com/company/pocketdevs",
+          "linkedin_id": "74928120",
+          "facebook_url": "facebook.com/pocketdevs.ph",
+          "twitter_url": null,
+          "website": "pocketdevs.ph"
+        },
+        "location_names": [
+          "mandaluyong city, mdy, philippines"
+        ],
+        "end_date": "2024-07",
+        "start_date": "2022-01",
+        "title": {
+          "name": "software engineering lead",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": "software",
+          "levels": [
+            "manager"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "bluewind asia corporation",
+          "size": "11-50",
+          "id": "64ofP9Xz2NkweXhDN1xSnQj1z2Qd",
+          "founded": null,
+          "industry": "information technology and services",
+          "industry_v2": "it services and it consulting",
+          "location": {
+            "name": "cebu city, central visayas, philippines",
+            "locality": "cebu city",
+            "region": "central visayas",
+            "metro": null,
+            "country": "philippines",
+            "continent": "asia",
+            "street_address": "15f mindanao avenue",
+            "address_line_2": null,
+            "postal_code": null,
+            "geo": "10.31,123.85"
+          },
+          "linkedin_url": "linkedin.com/company/bluewind-asia-corporation",
+          "linkedin_id": "95733022",
+          "facebook_url": "facebook.com/bluewindasia",
+          "twitter_url": null,
+          "website": "bluewind-asia.com"
+        },
+        "location_names": [
+          "cebu city, central visayas, philippines"
+        ],
+        "end_date": "2022-01",
+        "start_date": "2021-09",
+        "title": {
+          "name": "lead application developer",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": null,
+          "levels": [
+            "manager"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "bluewind asia corporation",
+          "size": "11-50",
+          "id": "64ofP9Xz2NkweXhDN1xSnQj1z2Qd",
+          "founded": null,
+          "industry": "information technology and services",
+          "industry_v2": "it services and it consulting",
+          "location": {
+            "name": "cebu city, central visayas, philippines",
+            "locality": "cebu city",
+            "region": "central visayas",
+            "metro": null,
+            "country": "philippines",
+            "continent": "asia",
+            "street_address": "15f mindanao avenue",
+            "address_line_2": null,
+            "postal_code": null,
+            "geo": "10.31,123.85"
+          },
+          "linkedin_url": "linkedin.com/company/bluewind-asia-corporation",
+          "linkedin_id": "95733022",
+          "facebook_url": "facebook.com/bluewindasia",
+          "twitter_url": null,
+          "website": "bluewind-asia.com"
+        },
+        "location_names": [
+          "cebu city, central visayas, philippines"
+        ],
+        "end_date": "2021-10",
+        "start_date": "2020-03",
+        "title": {
+          "name": "application developer",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "uv gullas college of medicine - study mbbs in philippines",
+          "size": "11-50",
+          "id": "BjgdJrVWskgtH7v97saVtwohG1ij",
+          "founded": 1919,
+          "industry": "education management",
+          "industry_v2": "education administration programs",
+          "location": {
+            "name": "st.thomas mount h.o, tamil nadu, india",
+            "locality": "st.thomas mount h.o",
+            "region": "tamil nadu",
+            "metro": null,
+            "country": "india",
+            "continent": "asia",
+            "street_address": "40h 1st floor no.1",
+            "address_line_2": null,
+            "postal_code": "600016",
+            "geo": "12.98,80.17"
+          },
+          "linkedin_url": "linkedin.com/company/uv-gullas-college-of-medicine",
+          "linkedin_id": "18748879",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "uvgullasmedicalcollege.com"
+        },
+        "location_names": [
+          "cebu city, central visayas, philippines"
+        ],
+        "end_date": "2020-04",
+        "start_date": "2020-01",
+        "title": {
+          "name": "software engineer",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": "software",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "gomo",
+          "size": "501-1000",
+          "id": "qJIOArlHFrJxx4EB8JMuQgrtDo4c",
+          "founded": 2003,
+          "industry": "internet",
+          "industry_v2": "technology, information and internet",
+          "location": {
+            "name": "guangzhou, guangdong, china",
+            "locality": "guangzhou",
+            "region": "guangdong",
+            "metro": null,
+            "country": "china",
+            "continent": "asia",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": "510055china",
+            "geo": "23.11,113.25"
+          },
+          "linkedin_url": "linkedin.com/company/sungy-mobile-limited",
+          "linkedin_id": "3993741",
+          "facebook_url": "facebook.com/golauncher",
+          "twitter_url": "twitter.com/golauncher",
+          "website": "sungymobile.com"
+        },
+        "location_names": [
+          "lapu-lapu city, central visayas, philippines"
+        ],
+        "end_date": "2019-12",
+        "start_date": "2019-07",
+        "title": {
+          "name": "software development intern",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": "software",
+          "levels": [
+            "training"
+          ]
+        },
+        "is_primary": false
+      }
+    ],
+    "education": [
+      {
+        "school": {
+          "name": "university of san carlos",
+          "type": "post-secondary institution",
+          "id": "pmCUJ2MlcR1Th9BPhLFGxw_0",
+          "location": {
+            "name": "cebu city, central visayas, philippines",
+            "locality": "cebu city",
+            "region": "central visayas",
+            "country": "philippines",
+            "continent": "asia"
+          },
+          "linkedin_url": "linkedin.com/school/university-of-san-carlos",
+          "facebook_url": null,
+          "twitter_url": null,
+          "linkedin_id": "217605",
+          "website": "usc.edu.ph",
+          "domain": "usc.edu.ph"
+        },
+        "degrees": [
+          "bachelors"
+        ],
+        "start_date": "2016",
+        "end_date": "2019",
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      }
+    ],
+    "source": "pdl"
+  },
+  "evaluation": "enough_information",
+  "confidence_score": 0.7,
+  "missing_fields": [
+    "sources"
+  ],
+  "retry_count": 1
+}

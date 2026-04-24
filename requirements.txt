@@ -1,0 +1,12 @@
+langgraph>=0.2.0
+langchain-core>=0.2.0
+langchain
+langchain-openai
+
+pydantic
+python-dotenv
+flask
+flask-cors
+
+chardet
+openai

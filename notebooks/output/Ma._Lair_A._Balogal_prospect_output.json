@@ -1,0 +1,342 @@
+{
+  "prospect_input": {
+    "name": "Ma. Lair A. Balogal",
+    "title": "AI/ML Computational Science Associate Manager",
+    "company": "Accenture",
+    "linkedin_url": "https://www.linkedin.com/in/lairbalogal/",
+    "company_website": "accenture.com"
+  },
+  "summary": "Ma Balogal is an AI/ML Computational Science Associate Manager at Accenture, a leading management consulting firm based in Dublin, Ireland. With a strong background in the utilities industry, Balogal has previously held various roles at Meralco, a major utility company in the Philippines, where they focused on local government affairs, corporate governance, and application administration. Balogal's expertise spans analysis, business process improvement, and renewable energy, reflecting a deep understanding of energy markets and financial modeling. The utilities sector is increasingly integrating AI and machine learning technologies, which positions Balogal at the forefront of innovation in this evolving industry.",
+  "search_results": [
+    "PDL profile found for ma balogal"
+  ],
+  "profile_enrichment": {
+    "full_name": "ma balogal",
+    "linkedin_url": "linkedin.com/in/lairbalogal",
+    "industry": "utilities",
+    "skills": [
+      "analysis",
+      "business analysis",
+      "business process improvement",
+      "commodity markets",
+      "electric power",
+      "electricity markets",
+      "energy",
+      "energy markets",
+      "financial analysis",
+      "financial modeling",
+      "management",
+      "power generation",
+      "project management",
+      "renewable energy",
+      "risk management",
+      "sap"
+    ],
+    "experience": [
+      {
+        "company": {
+          "name": "accenture",
+          "size": "10001+",
+          "id": "NYYbtRj1s6utKbHMHSioGQntpYZ9",
+          "founded": 1989,
+          "industry": "management consulting",
+          "industry_v2": "business consulting and services",
+          "location": {
+            "name": "dublin 2, leinster, ireland",
+            "locality": "dublin 2",
+            "region": "leinster",
+            "metro": null,
+            "country": "ireland",
+            "continent": "europe",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": "dublin 2",
+            "geo": "53.34,-6.25"
+          },
+          "linkedin_url": "linkedin.com/company/accenture",
+          "linkedin_id": "1033",
+          "facebook_url": "facebook.com/accenture",
+          "twitter_url": "twitter.com/accenture",
+          "website": "accenture.com"
+        },
+        "location_names": [],
+        "end_date": null,
+        "start_date": "2025-06",
+        "title": {
+          "name": "ai / ml computational science associate manager",
+          "class": "services",
+          "role": "professional_service",
+          "sub_role": "consulting",
+          "levels": []
+        },
+        "is_primary": true
+      },
+      {
+        "company": {
+          "name": "accenture",
+          "size": "10001+",
+          "id": "NYYbtRj1s6utKbHMHSioGQntpYZ9",
+          "founded": 1989,
+          "industry": "management consulting",
+          "industry_v2": "business consulting and services",
+          "location": {
+            "name": "dublin 2, leinster, ireland",
+            "locality": "dublin 2",
+            "region": "leinster",
+            "metro": null,
+            "country": "ireland",
+            "continent": "europe",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": "dublin 2",
+            "geo": "53.34,-6.25"
+          },
+          "linkedin_url": "linkedin.com/company/accenture",
+          "linkedin_id": "1033",
+          "facebook_url": "facebook.com/accenture",
+          "twitter_url": "twitter.com/accenture",
+          "website": "accenture.com"
+        },
+        "location_names": [],
+        "end_date": "2025-06",
+        "start_date": "2023-09",
+        "title": {
+          "name": "ai / ml computational science team lead",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": "data_science",
+          "levels": [
+            "manager"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "meralco",
+          "size": "5001-10000",
+          "id": "ZzvPC0cG6pDv8KNC0CuYGwxmU8sz",
+          "founded": 1903,
+          "industry": "utilities",
+          "industry_v2": "utilities",
+          "location": {
+            "name": "pasig, philippines",
+            "locality": null,
+            "region": "pasig",
+            "metro": null,
+            "country": "philippines",
+            "continent": "asia",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": "0300",
+            "geo": null
+          },
+          "linkedin_url": "linkedin.com/company/meralco",
+          "linkedin_id": "39149",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "meralco.com.ph"
+        },
+        "location_names": [],
+        "end_date": "2023-09",
+        "start_date": "2017-02",
+        "title": {
+          "name": "specialist, local government affairs and special projects",
+          "class": "services",
+          "role": "public_service",
+          "sub_role": "political",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "meralco",
+          "size": "5001-10000",
+          "id": "ZzvPC0cG6pDv8KNC0CuYGwxmU8sz",
+          "founded": 1903,
+          "industry": "utilities",
+          "industry_v2": "utilities",
+          "location": {
+            "name": "pasig, philippines",
+            "locality": null,
+            "region": "pasig",
+            "metro": null,
+            "country": "philippines",
+            "continent": "asia",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": "0300",
+            "geo": null
+          },
+          "linkedin_url": "linkedin.com/company/meralco",
+          "linkedin_id": "39149",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "meralco.com.ph"
+        },
+        "location_names": [],
+        "end_date": "2017-02",
+        "start_date": "2015-04",
+        "title": {
+          "name": "corporate governance manager",
+          "class": "general_and_administrative",
+          "role": "operations",
+          "sub_role": "administrative",
+          "levels": [
+            "manager"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "meralco",
+          "size": "5001-10000",
+          "id": "ZzvPC0cG6pDv8KNC0CuYGwxmU8sz",
+          "founded": 1903,
+          "industry": "utilities",
+          "industry_v2": "utilities",
+          "location": {
+            "name": "pasig, philippines",
+            "locality": null,
+            "region": "pasig",
+            "metro": null,
+            "country": "philippines",
+            "continent": "asia",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": "0300",
+            "geo": null
+          },
+          "linkedin_url": "linkedin.com/company/meralco",
+          "linkedin_id": "39149",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "meralco.com.ph"
+        },
+        "location_names": [],
+        "end_date": "2015-03",
+        "start_date": "2010-07",
+        "title": {
+          "name": "corporate governance analyst",
+          "class": "general_and_administrative",
+          "role": "analyst",
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "meralco",
+          "size": "5001-10000",
+          "id": "ZzvPC0cG6pDv8KNC0CuYGwxmU8sz",
+          "founded": 1903,
+          "industry": "utilities",
+          "industry_v2": "utilities",
+          "location": {
+            "name": "pasig, philippines",
+            "locality": null,
+            "region": "pasig",
+            "metro": null,
+            "country": "philippines",
+            "continent": "asia",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": "0300",
+            "geo": null
+          },
+          "linkedin_url": "linkedin.com/company/meralco",
+          "linkedin_id": "39149",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "meralco.com.ph"
+        },
+        "location_names": [],
+        "end_date": "2010-06",
+        "start_date": "2006-06",
+        "title": {
+          "name": "application administrator",
+          "class": "general_and_administrative",
+          "role": "operations",
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      }
+    ],
+    "education": [
+      {
+        "school": {
+          "name": "asian institute of management",
+          "type": "post-secondary institution",
+          "id": "WtjlYP5geEWkA6Hw1l7TIQ_0",
+          "location": {
+            "name": "legaspi village, metro manila, philippines",
+            "locality": "legaspi village",
+            "region": "metro manila",
+            "country": "philippines",
+            "continent": "asia"
+          },
+          "linkedin_url": "linkedin.com/school/asian-institute-of-management",
+          "facebook_url": "facebook.com/asianinstituteofmanagement",
+          "twitter_url": null,
+          "linkedin_id": "20862",
+          "website": "aim.edu",
+          "domain": "aim.edu"
+        },
+        "degrees": [
+          "master of science",
+          "masters"
+        ],
+        "start_date": "2022-07",
+        "end_date": "2023",
+        "majors": [
+          "data science"
+        ],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "university of the philippines",
+          "type": "post-secondary institution",
+          "id": "0rEtKVxhlpqefvs3hli2NA_0",
+          "location": {
+            "name": "quezon city, metro manila, philippines",
+            "locality": "quezon city",
+            "region": "metro manila",
+            "country": "philippines",
+            "continent": "asia"
+          },
+          "linkedin_url": "linkedin.com/school/university-of-the-philippines",
+          "facebook_url": "facebook.com/upsystem",
+          "twitter_url": "twitter.com/upsystem",
+          "linkedin_id": "166683",
+          "website": "up.edu.ph",
+          "domain": "up.edu.ph"
+        },
+        "degrees": [
+          "bachelor of science",
+          "bachelors"
+        ],
+        "start_date": "2002",
+        "end_date": "2006",
+        "majors": [
+          "business economics",
+          "finance"
+        ],
+        "minors": [],
+        "gpa": null
+      }
+    ],
+    "source": "pdl"
+  },
+  "evaluation": "enough_information",
+  "confidence_score": 0.7,
+  "missing_fields": [
+    "sources"
+  ],
+  "retry_count": 1
+}

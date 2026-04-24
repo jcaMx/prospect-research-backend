@@ -1,0 +1,30 @@
+{
+  "prospect_input": {
+    "name": "Nancy  Spear",
+    "title": "",
+    "company": "Nancy's Tech Help",
+    "linkedin_url": "",
+    "company_website": "www.nancystechhelp.com"
+  },
+  "summary": "Nancy Spear is the owner of Nancy's Tech Help, a service dedicated to assisting older adults with technology-related issues. Based in Culver City, California, she has built a reputation for providing personalized support, particularly during the COVID-19 pandemic, which highlighted the importance of technology for seniors. With over 816 followers and a strong professional network, Nancy emphasizes direct communication and customer care, ensuring that clients receive individualized attention without being transferred to multiple representatives. Her contact information includes a phone number (310-365-9951) and email (info@nancys-tech-help.com), along with a website (www.nancystechhelp.com) for further inquiries.",
+  "search_results": [
+    "PDL enrichment failed: 404 Client Error: NOT FOUND for url: https://api.peopledatalabs.com/v5/person/enrich?api_key=4985f6057b3c8564638ee50cd39f6094b99806581231c31c7ffc0ec56838db87&name=Nancy++Spear&company=Nancy%27s+Tech+Help&company_domain=www.nancystechhelp.com",
+    "Nancy Spear Nancy's Tech Help for Older Adults 310-365-9951 \u2022 nancy@nancystechhelp.com \u2022 nancystechhelp.com \u00b7 No photo description available. Jeff F ...",
+    "Nancy Spear. Nancy's Tech Help for Older Adults Lewis & Clark College. Culver City, California, United States. 816 followers 500+ connections. See ...",
+    "Nancy Spear Nancy's Tech Help for Older Adults 310-365-9951 \u2022 info@nancys-tech-help.com \u2022 www.nancys-tech-help.com. Photo by Nancy's Tech Help on December 11 ...",
+    "Nancy Spear said she's known for years that her tech service, Nancy's Tech Help, helps some seniors get through the day. Now, with the COVID-19 ...",
+    "Nancy's Tech Help. Nancy is the owner of Nancy's Tech Help ... Nancy SpearNancy's Tech HelpTechnology for Older Adults. 0. previous ...",
+    "Nancy Spear. Nancy's Tech Help for Older Adults Lewis & Clark College. Culver City, California, United States. 816 followers 500+ connections. See ...",
+    "And I'm so glad it does. NANCY SPEAR. Nancy's Tech Help for Older Adults. info@nancys-tech-help.com. www.nancys-tech-help.com.",
+    "I look forward to hearing from you. NANCY SPEAR. Nancy's Tech Help for Older Adults. info@nancys-tech-help.com. nancys-tech-help.com.",
+    "She's my big shot. Nancy Spear. Nancy's Tech Help for Older Adults. 310-365-9951 \u2022 info@nancys-tech-help.com \u2022 www.nancys-tech-help.com \u00b7 6 1 ...",
+    "Without ever passing you on to the next customer service rep. NANCY SPEAR Nancy's Tech Help for Older Adults. 310-365-9951 \u2022 info@nancys-tech- ..."
+  ],
+  "profile_enrichment": null,
+  "evaluation": "retry",
+  "confidence_score": 0.6,
+  "missing_fields": [
+    "linkedin"
+  ],
+  "retry_count": 3
+}

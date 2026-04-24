@@ -1,0 +1,741 @@
+{
+  "prospect_input": {
+    "name": "David Poll",
+    "title": "Senior Director of Engineering",
+    "company": "Github",
+    "linkedin_url": "https://www.linkedin.com/in/depoll/",
+    "company_website": ""
+  },
+  "summary": "David Poll is the Senior Director of Engineering at GitHub, a prominent company in the computer software industry known for its platform that facilitates version control and collaboration for software development projects. With a strong background in engineering management and extensive experience in various programming languages and technologies, including cloud computing and mobile application development, Poll has held significant roles at major tech companies like Google and Microsoft. His insights into the software development landscape highlight the increasing importance of cloud-based solutions and collaborative tools, reflecting the industry's shift towards more integrated and agile development practices.",
+  "search_results": [
+    "PDL profile found for david poll"
+  ],
+  "profile_enrichment": {
+    "full_name": "david poll",
+    "linkedin_url": "linkedin.com/in/depoll",
+    "industry": "computer software",
+    "skills": [
+      ".net framework",
+      "android",
+      "android development",
+      "api design",
+      "c",
+      "c#",
+      "c++",
+      "cloud computing",
+      "computer science",
+      "continuous integration and continuous delivery",
+      "distributed systems",
+      "engineering management",
+      "firebase",
+      "google cloud platform",
+      "identity and access management",
+      "ios",
+      "ios development",
+      "java",
+      "javascript",
+      "kotlin",
+      "leadership",
+      "machine learning",
+      "management",
+      "mobile applications",
+      "mobile devices",
+      "node.js",
+      "objective c",
+      "open source software",
+      "organizational leadership",
+      "product management",
+      "python",
+      "ruby",
+      "ruby on rails",
+      "sdk development",
+      "software design",
+      "software development",
+      "software engineering",
+      "startups",
+      "strategy",
+      "swift",
+      "user experience",
+      "xcode"
+    ],
+    "experience": [
+      {
+        "company": {
+          "name": "github",
+          "size": "501-1000",
+          "id": "SLgd88Xt9YznxtvwCPhXdwSE9Orq",
+          "founded": 2008,
+          "industry": "computer software",
+          "industry_v2": "software development",
+          "location": {
+            "name": "san francisco, california, united states",
+            "locality": "san francisco",
+            "region": "california",
+            "metro": "san francisco, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "88 colin p kelly jr street",
+            "address_line_2": null,
+            "postal_code": "94107",
+            "geo": "37.76,-122.40"
+          },
+          "linkedin_url": "linkedin.com/company/github",
+          "linkedin_id": "1418841",
+          "facebook_url": "facebook.com/github",
+          "twitter_url": "twitter.com/github",
+          "website": "github.com"
+        },
+        "location_names": [],
+        "end_date": null,
+        "start_date": "2025-12",
+        "title": {
+          "name": "senior director of engineering",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": null,
+          "levels": [
+            "senior",
+            "director"
+          ]
+        },
+        "is_primary": true
+      },
+      {
+        "company": {
+          "name": "google",
+          "size": "10001+",
+          "id": "aKCIYBNF9ey6o5CjHCCO4goHYKlf",
+          "founded": 1998,
+          "industry": "computer software",
+          "industry_v2": "software development",
+          "location": {
+            "name": "mountain view, california, united states",
+            "locality": "mountain view",
+            "region": "california",
+            "metro": "san jose, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1600 amphitheatre parkway",
+            "address_line_2": null,
+            "postal_code": "94043",
+            "geo": "37.39,-122.07"
+          },
+          "linkedin_url": "linkedin.com/company/google",
+          "linkedin_id": "1441",
+          "facebook_url": "facebook.com/google",
+          "twitter_url": "twitter.com/google",
+          "website": "google.com"
+        },
+        "location_names": [
+          "sunnyvale, california, united states"
+        ],
+        "end_date": "2025-12",
+        "start_date": "2023-09",
+        "title": {
+          "name": "principal engineering manager - cloud sdk",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": "devops",
+          "levels": [
+            "manager"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "google",
+          "size": "10001+",
+          "id": "aKCIYBNF9ey6o5CjHCCO4goHYKlf",
+          "founded": 1998,
+          "industry": "computer software",
+          "industry_v2": "software development",
+          "location": {
+            "name": "mountain view, california, united states",
+            "locality": "mountain view",
+            "region": "california",
+            "metro": "san jose, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1600 amphitheatre parkway",
+            "address_line_2": null,
+            "postal_code": "94043",
+            "geo": "37.39,-122.07"
+          },
+          "linkedin_url": "linkedin.com/company/google",
+          "linkedin_id": "1441",
+          "facebook_url": "facebook.com/google",
+          "twitter_url": "twitter.com/google",
+          "website": "google.com"
+        },
+        "location_names": [
+          "mountain view, california, united states"
+        ],
+        "end_date": "2023-09",
+        "start_date": "2022-03",
+        "title": {
+          "name": "principal engineering manager - google play services",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": null,
+          "levels": [
+            "manager"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "google",
+          "size": "10001+",
+          "id": "aKCIYBNF9ey6o5CjHCCO4goHYKlf",
+          "founded": 1998,
+          "industry": "computer software",
+          "industry_v2": "software development",
+          "location": {
+            "name": "mountain view, california, united states",
+            "locality": "mountain view",
+            "region": "california",
+            "metro": "san jose, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1600 amphitheatre parkway",
+            "address_line_2": null,
+            "postal_code": "94043",
+            "geo": "37.39,-122.07"
+          },
+          "linkedin_url": "linkedin.com/company/google",
+          "linkedin_id": "1441",
+          "facebook_url": "facebook.com/google",
+          "twitter_url": "twitter.com/google",
+          "website": "google.com"
+        },
+        "location_names": [
+          "mountain view, california, united states"
+        ],
+        "end_date": "2022-03",
+        "start_date": "2020-12",
+        "title": {
+          "name": "principal engineering manager - google assistant",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "google",
+          "size": "10001+",
+          "id": "aKCIYBNF9ey6o5CjHCCO4goHYKlf",
+          "founded": 1998,
+          "industry": "computer software",
+          "industry_v2": "software development",
+          "location": {
+            "name": "mountain view, california, united states",
+            "locality": "mountain view",
+            "region": "california",
+            "metro": "san jose, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1600 amphitheatre parkway",
+            "address_line_2": null,
+            "postal_code": "94043",
+            "geo": "37.39,-122.07"
+          },
+          "linkedin_url": "linkedin.com/company/google",
+          "linkedin_id": "1441",
+          "facebook_url": "facebook.com/google",
+          "twitter_url": "twitter.com/google",
+          "website": "google.com"
+        },
+        "location_names": [
+          "mountain view, california, united states",
+          "mountain view, california, united states",
+          "sunnyvale, california, united states"
+        ],
+        "end_date": "2020-12",
+        "start_date": "2015-08",
+        "title": {
+          "name": "principal engineering manager - firebase",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": null,
+          "levels": [
+            "manager"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "hoomi",
+          "size": "1-10",
+          "id": "5HkbaCEBjLJACLQSCMyPzAfgoVYr",
+          "founded": null,
+          "industry": "computer software",
+          "industry_v2": "software development",
+          "location": null,
+          "linkedin_url": "linkedin.com/company/hoomi",
+          "linkedin_id": "6432129",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "hoomi.co"
+        },
+        "location_names": [
+          "mountain view, california, united states"
+        ],
+        "end_date": "2015-08",
+        "start_date": "2014-09",
+        "title": {
+          "name": "co-founder and chief executive officer",
+          "class": "general_and_administrative",
+          "role": "operations",
+          "sub_role": "executive",
+          "levels": [
+            "cxo",
+            "owner"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "facebook",
+          "size": "10001+",
+          "id": "pNX89m6UGXrHYyTaolvXwg5t5Dtg",
+          "founded": 2004,
+          "industry": "computer software",
+          "industry_v2": "software development",
+          "location": {
+            "name": "menlo park, california, united states",
+            "locality": "menlo park",
+            "region": "california",
+            "metro": "san francisco, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1 hacker way",
+            "address_line_2": null,
+            "postal_code": "94025",
+            "geo": "37.43,-122.17"
+          },
+          "linkedin_url": "linkedin.com/company/facebook",
+          "linkedin_id": "76987811",
+          "facebook_url": null,
+          "twitter_url": "twitter.com/facebook",
+          "website": "facebook.com"
+        },
+        "location_names": [
+          "menlo park, california, united states"
+        ],
+        "end_date": "2014-05",
+        "start_date": "2013-05",
+        "title": {
+          "name": "software engineer",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": "software",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "parse",
+          "size": "11-50",
+          "id": "BSsLJtnk73Xv8V8MdKL9hwXU15wU",
+          "founded": 2011,
+          "industry": "computer software",
+          "industry_v2": "software development",
+          "location": {
+            "name": "menlo park, california, united states",
+            "locality": "menlo park",
+            "region": "california",
+            "metro": "san francisco, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1 hacker way",
+            "address_line_2": null,
+            "postal_code": "94025",
+            "geo": "37.43,-122.17"
+          },
+          "linkedin_url": "linkedin.com/company/parse",
+          "linkedin_id": "2696789",
+          "facebook_url": "facebook.com/parseit",
+          "twitter_url": "twitter.com/parseit",
+          "website": "parse.com"
+        },
+        "location_names": [
+          "san francisco, california, united states"
+        ],
+        "end_date": "2014-05",
+        "start_date": "2012-01",
+        "title": {
+          "name": "software engineer",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": "software",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "google",
+          "size": "10001+",
+          "id": "aKCIYBNF9ey6o5CjHCCO4goHYKlf",
+          "founded": 1998,
+          "industry": "computer software",
+          "industry_v2": "software development",
+          "location": {
+            "name": "mountain view, california, united states",
+            "locality": "mountain view",
+            "region": "california",
+            "metro": "san jose, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1600 amphitheatre parkway",
+            "address_line_2": null,
+            "postal_code": "94043",
+            "geo": "37.39,-122.07"
+          },
+          "linkedin_url": "linkedin.com/company/google",
+          "linkedin_id": "1441",
+          "facebook_url": "facebook.com/google",
+          "twitter_url": "twitter.com/google",
+          "website": "google.com"
+        },
+        "location_names": [
+          "mountain view, california, united states"
+        ],
+        "end_date": "2012-01",
+        "start_date": "2011-04",
+        "title": {
+          "name": "software engineer - chrome",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": "software",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "depollsoft",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "mountain view, california, united states"
+        ],
+        "end_date": null,
+        "start_date": "2010-11",
+        "title": {
+          "name": "independent app developer",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": null,
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "microsoft",
+          "size": "10001+",
+          "id": "RZOFiRjw26VpLObnwmYXGgRyn3aW",
+          "founded": 1975,
+          "industry": "computer software",
+          "industry_v2": "software development",
+          "location": {
+            "name": "redmond, washington, united states",
+            "locality": "redmond",
+            "region": "washington",
+            "metro": "seattle, washington",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1 microsoft way",
+            "address_line_2": null,
+            "postal_code": "98052",
+            "geo": "47.65,-122.03"
+          },
+          "linkedin_url": "linkedin.com/company/microsoft",
+          "linkedin_id": "1035",
+          "facebook_url": "facebook.com/microsoft",
+          "twitter_url": "twitter.com/microsoft",
+          "website": "microsoft.com"
+        },
+        "location_names": [],
+        "end_date": "2011-03",
+        "start_date": "2010-10",
+        "title": {
+          "name": "senior program manager - speech@microsoft",
+          "class": "services",
+          "role": "fulfillment",
+          "sub_role": "project_management",
+          "levels": [
+            "senior"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "microsoft",
+          "size": "10001+",
+          "id": "RZOFiRjw26VpLObnwmYXGgRyn3aW",
+          "founded": 1975,
+          "industry": "computer software",
+          "industry_v2": "software development",
+          "location": {
+            "name": "redmond, washington, united states",
+            "locality": "redmond",
+            "region": "washington",
+            "metro": "seattle, washington",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1 microsoft way",
+            "address_line_2": null,
+            "postal_code": "98052",
+            "geo": "47.65,-122.03"
+          },
+          "linkedin_url": "linkedin.com/company/microsoft",
+          "linkedin_id": "1035",
+          "facebook_url": "facebook.com/microsoft",
+          "twitter_url": "twitter.com/microsoft",
+          "website": "microsoft.com"
+        },
+        "location_names": [
+          "redmond, washington, united states"
+        ],
+        "end_date": "2010-10",
+        "start_date": "2008-06",
+        "title": {
+          "name": "program manager - silverlight",
+          "class": "services",
+          "role": "fulfillment",
+          "sub_role": "project_management",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "microsoft",
+          "size": "10001+",
+          "id": "RZOFiRjw26VpLObnwmYXGgRyn3aW",
+          "founded": 1975,
+          "industry": "computer software",
+          "industry_v2": "software development",
+          "location": {
+            "name": "redmond, washington, united states",
+            "locality": "redmond",
+            "region": "washington",
+            "metro": "seattle, washington",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1 microsoft way",
+            "address_line_2": null,
+            "postal_code": "98052",
+            "geo": "47.65,-122.03"
+          },
+          "linkedin_url": "linkedin.com/company/microsoft",
+          "linkedin_id": "1035",
+          "facebook_url": "facebook.com/microsoft",
+          "twitter_url": "twitter.com/microsoft",
+          "website": "microsoft.com"
+        },
+        "location_names": [
+          "redmond, washington, united states"
+        ],
+        "end_date": "2007-08",
+        "start_date": "2007-05",
+        "title": {
+          "name": "program manager intern - .net ria services / client",
+          "class": "services",
+          "role": "fulfillment",
+          "sub_role": "project_management",
+          "levels": [
+            "training"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "microsoft",
+          "size": "10001+",
+          "id": "RZOFiRjw26VpLObnwmYXGgRyn3aW",
+          "founded": 1975,
+          "industry": "computer software",
+          "industry_v2": "software development",
+          "location": {
+            "name": "redmond, washington, united states",
+            "locality": "redmond",
+            "region": "washington",
+            "metro": "seattle, washington",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1 microsoft way",
+            "address_line_2": null,
+            "postal_code": "98052",
+            "geo": "47.65,-122.03"
+          },
+          "linkedin_url": "linkedin.com/company/microsoft",
+          "linkedin_id": "1035",
+          "facebook_url": "facebook.com/microsoft",
+          "twitter_url": "twitter.com/microsoft",
+          "website": "microsoft.com"
+        },
+        "location_names": [
+          "redmond, washington, united states"
+        ],
+        "end_date": "2006-08",
+        "start_date": "2006-05",
+        "title": {
+          "name": "program manager intern - acropolis",
+          "class": "services",
+          "role": "fulfillment",
+          "sub_role": "project_management",
+          "levels": [
+            "training"
+          ]
+        },
+        "is_primary": false
+      }
+    ],
+    "education": [
+      {
+        "school": {
+          "name": "university of california, berkeley",
+          "type": "post-secondary institution",
+          "id": "xdw-CISb7AfjPKNT3mLqBA_0",
+          "location": {
+            "name": "berkeley, california, united states",
+            "locality": "berkeley",
+            "region": "california",
+            "country": "united states",
+            "continent": "north america"
+          },
+          "linkedin_url": "linkedin.com/school/uc-berkeley",
+          "facebook_url": "facebook.com/ucberkeley",
+          "twitter_url": "twitter.com/ucberkeley",
+          "linkedin_id": "2517",
+          "website": "berkeley.edu",
+          "domain": "berkeley.edu"
+        },
+        "degrees": [
+          "master of science",
+          "masters"
+        ],
+        "start_date": "2008-01",
+        "end_date": "2008",
+        "majors": [
+          "computer science"
+        ],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "university of california, berkeley",
+          "type": "post-secondary institution",
+          "id": "xdw-CISb7AfjPKNT3mLqBA_0",
+          "location": {
+            "name": "berkeley, california, united states",
+            "locality": "berkeley",
+            "region": "california",
+            "country": "united states",
+            "continent": "north america"
+          },
+          "linkedin_url": "linkedin.com/school/uc-berkeley",
+          "facebook_url": "facebook.com/ucberkeley",
+          "twitter_url": "twitter.com/ucberkeley",
+          "linkedin_id": "2517",
+          "website": "berkeley.edu",
+          "domain": "berkeley.edu"
+        },
+        "degrees": [
+          "bachelor of arts",
+          "bachelors"
+        ],
+        "start_date": "2005-01",
+        "end_date": "2007",
+        "majors": [
+          "computer science"
+        ],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "troy high school",
+          "type": "post-secondary institution",
+          "id": "pAdLvEafjQBHE7gLv7RtAA_0",
+          "location": {
+            "name": "fullerton, california, united states",
+            "locality": "fullerton",
+            "region": "california",
+            "country": "united states",
+            "continent": "north america"
+          },
+          "linkedin_url": "linkedin.com/school/troyhighschool",
+          "facebook_url": null,
+          "twitter_url": null,
+          "linkedin_id": "18050748",
+          "website": "troyhigh.org",
+          "domain": "troyhigh.org"
+        },
+        "degrees": [],
+        "start_date": "2001",
+        "end_date": "2005",
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "troy high school",
+          "type": "post-secondary institution",
+          "id": "pAdLvEafjQBHE7gLv7RtAA_0",
+          "location": {
+            "name": "fullerton, california, united states",
+            "locality": "fullerton",
+            "region": "california",
+            "country": "united states",
+            "continent": "north america"
+          },
+          "linkedin_url": "linkedin.com/school/troyhighschool",
+          "facebook_url": null,
+          "twitter_url": null,
+          "linkedin_id": "18050748",
+          "website": "troyhigh.org",
+          "domain": "troyhigh.org"
+        },
+        "degrees": [],
+        "start_date": null,
+        "end_date": null,
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      }
+    ],
+    "source": "pdl"
+  },
+  "evaluation": "enough_information",
+  "confidence_score": 0.7,
+  "missing_fields": [
+    "sources"
+  ],
+  "retry_count": 1
+}

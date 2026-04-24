@@ -1,0 +1,700 @@
+{
+  "prospect_input": {
+    "name": "Lisa Vasquez",
+    "title": "Sr. Manager IT Business Operations",
+    "company": "Kaiser Permanente",
+    "linkedin_url": "https://www.linkedin.com/in/lvasquez/",
+    "company_website": "https://healthy.kaiserpermanente.org/front-door"
+  },
+  "summary": "Acue Lisa Vasquez is a seasoned professional in the hospital and health care industry, currently serving as the Senior Manager of IT Business Operations at Kaiser Permanente, a leading health care provider founded in 1945. In addition to her role at Kaiser Permanente, she is also the Vice President and Commissioner of the Commission on Community and Family Services for the City of Los Angeles. With a strong background in business analysis, project management, and IT strategy, Vasquez has held various significant positions in health care organizations, including Molina Healthcare and Children's Hospital Los Angeles. Her extensive experience highlights the critical intersection of technology and health care, particularly in improving operational efficiencies and enhancing patient care services in a rapidly evolving industry.",
+  "search_results": [
+    "PDL profile found for acue lisa vasquez"
+  ],
+  "profile_enrichment": {
+    "id": "m8Lh5A601FWCiXmG48EGiw_0000",
+    "full_name": "acue lisa vasquez",
+    "first_name": "acue",
+    "middle_initial": null,
+    "middle_name": null,
+    "last_initial": "l",
+    "last_name": "lisa vasquez",
+    "sex": "female",
+    "birth_year": false,
+    "birth_date": false,
+    "linkedin_url": "linkedin.com/in/lvasquez",
+    "linkedin_username": "lvasquez",
+    "linkedin_id": "15704012",
+    "facebook_url": null,
+    "facebook_username": null,
+    "facebook_id": null,
+    "twitter_url": null,
+    "twitter_username": null,
+    "github_url": null,
+    "github_username": null,
+    "work_email": false,
+    "personal_emails": true,
+    "recommended_personal_email": true,
+    "mobile_phone": false,
+    "industry": "hospital & health care",
+    "job_title": null,
+    "job_title_role": null,
+    "job_title_sub_role": null,
+    "job_title_class": null,
+    "job_title_levels": [],
+    "job_company_id": null,
+    "job_company_name": null,
+    "job_company_website": null,
+    "job_company_size": null,
+    "job_company_founded": null,
+    "job_company_industry": null,
+    "job_company_industry_v2": null,
+    "job_company_linkedin_url": null,
+    "job_company_linkedin_id": null,
+    "job_company_facebook_url": null,
+    "job_company_twitter_url": null,
+    "job_company_location_name": null,
+    "job_company_location_locality": null,
+    "job_company_location_metro": null,
+    "job_company_location_region": null,
+    "job_company_location_geo": null,
+    "job_company_location_street_address": null,
+    "job_company_location_address_line_2": null,
+    "job_company_location_postal_code": null,
+    "job_company_location_country": null,
+    "job_company_location_continent": null,
+    "job_last_changed": null,
+    "job_last_verified": null,
+    "job_start_date": null,
+    "location_name": true,
+    "location_locality": true,
+    "location_metro": true,
+    "location_region": true,
+    "location_country": "united states",
+    "location_continent": "north america",
+    "location_street_address": false,
+    "location_address_line_2": null,
+    "location_postal_code": false,
+    "location_geo": true,
+    "location_last_updated": "2026-02-04",
+    "phone_numbers": true,
+    "emails": true,
+    "interests": [],
+    "skills": [
+      "business analysis",
+      "business intelligence",
+      "business process",
+      "business process improvement",
+      "change management",
+      "creative direction",
+      "integration",
+      "it management",
+      "it strategy",
+      "leadership",
+      "management",
+      "outsourcing",
+      "pmo",
+      "process improvement",
+      "program management",
+      "project management",
+      "project portfolio management",
+      "requirements analysis",
+      "saas",
+      "sdlc",
+      "software development life cycle",
+      "strategic planning",
+      "strategy",
+      "time management",
+      "vendor management",
+      "visio"
+    ],
+    "location_names": true,
+    "regions": true,
+    "countries": [
+      "united states"
+    ],
+    "street_addresses": false,
+    "experience": [
+      {
+        "company": {
+          "name": "city of los angeles",
+          "size": "10001+",
+          "id": "xNJvBtW7A6Vze8gxxvW7fgSKsZQd",
+          "founded": null,
+          "industry": "government administration",
+          "industry_v2": "government administration",
+          "location": {
+            "name": "los angeles, california, united states",
+            "locality": "los angeles",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "200 north spring street",
+            "address_line_2": null,
+            "postal_code": "90012",
+            "geo": "34.00,-118.21"
+          },
+          "linkedin_url": "linkedin.com/company/city-of-los-angeles",
+          "linkedin_id": "163081",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "lacity.org"
+        },
+        "location_names": [],
+        "end_date": "2025-09",
+        "start_date": "2023-09",
+        "title": {
+          "name": "commissioner vice president- commission on community and family services",
+          "class": null,
+          "role": null,
+          "sub_role": null,
+          "levels": [
+            "vp"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "kaiser permanente",
+          "size": "10001+",
+          "id": "6Sx9YFBoEHTGmoZe5nI7Egib7nl2",
+          "founded": 1945,
+          "industry": "hospital & health care",
+          "industry_v2": "hospitals and health care",
+          "location": {
+            "name": "oakland, california, united states",
+            "locality": "oakland",
+            "region": "california",
+            "metro": "san francisco, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1 kaiser plaza",
+            "address_line_2": null,
+            "postal_code": "94612",
+            "geo": "37.76,-122.20"
+          },
+          "linkedin_url": "linkedin.com/company/kaiser-permanente",
+          "linkedin_id": "1550",
+          "facebook_url": "facebook.com/kpthrive",
+          "twitter_url": "twitter.com/kpthrive",
+          "website": "kaiserpermanente.org"
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2025-11",
+        "start_date": "2018-08",
+        "title": {
+          "name": "senior manager it business operations",
+          "class": "general_and_administrative",
+          "role": "analyst",
+          "sub_role": "revenue_operations",
+          "levels": [
+            "senior",
+            "manager"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "california state university, los angeles",
+          "size": "1001-5000",
+          "id": "FbBvCFGsZ8dbbLQqv5ki2wPxf4pW",
+          "founded": 1947,
+          "industry": "higher education",
+          "industry_v2": null,
+          "location": {
+            "name": "los angeles, california, united states",
+            "locality": "los angeles",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "5151 state university drive",
+            "address_line_2": null,
+            "postal_code": "90032",
+            "geo": "34.00,-118.21"
+          },
+          "linkedin_url": "linkedin.com/company/california-state-university-los-angeles",
+          "linkedin_id": "16237",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": "calstatela.edu"
+        },
+        "location_names": [],
+        "end_date": "2025-11",
+        "start_date": "2018-04",
+        "title": {
+          "name": "assoc.professor, project management",
+          "class": "services",
+          "role": "education",
+          "sub_role": "professor",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "molina healthcare",
+          "size": "10001+",
+          "id": "iBxJCk81eRr84XrvTQjgCQ5JvrPO",
+          "founded": 1980,
+          "industry": "hospital & health care",
+          "industry_v2": "hospitals and health care",
+          "location": {
+            "name": "long beach, california, united states",
+            "locality": "long beach",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "200 oceangate",
+            "address_line_2": null,
+            "postal_code": "90802",
+            "geo": "33.81,-118.17"
+          },
+          "linkedin_url": "linkedin.com/company/molina-healthcare",
+          "linkedin_id": "15283",
+          "facebook_url": "facebook.com/molinahealth",
+          "twitter_url": "twitter.com/molinahealth",
+          "website": "molinahealthcare.com"
+        },
+        "location_names": [],
+        "end_date": "2018-06",
+        "start_date": "2018-04",
+        "title": {
+          "name": "senior program manager - consultant",
+          "class": "services",
+          "role": "fulfillment",
+          "sub_role": "project_management",
+          "levels": [
+            "senior"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "city of hope",
+          "size": "10001+",
+          "id": "Gmgmhm1DBZzpTQ2EdeaFOA2bt95a",
+          "founded": 1913,
+          "industry": "hospital & health care",
+          "industry_v2": "hospitals and health care",
+          "location": {
+            "name": "duarte, california, united states",
+            "locality": "duarte",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1500 east duarte road",
+            "address_line_2": null,
+            "postal_code": "91010",
+            "geo": "34.14,-117.95"
+          },
+          "linkedin_url": "linkedin.com/company/city-of-hope",
+          "linkedin_id": "163079",
+          "facebook_url": "facebook.com/cityofhope",
+          "twitter_url": "twitter.com/cityofhope",
+          "website": "cityofhope.org"
+        },
+        "location_names": [],
+        "end_date": "2018-01",
+        "start_date": "2017-09",
+        "title": {
+          "name": "senior program manager - consultant",
+          "class": "services",
+          "role": "fulfillment",
+          "sub_role": "project_management",
+          "levels": [
+            "senior"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "ucla extension",
+          "size": "1-10",
+          "id": "ieouYEhQVwNgVShGxAWvzglzIYGW",
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": "linkedin.com/company/uclaextension",
+          "linkedin_id": "166561",
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [],
+        "end_date": "2018-12",
+        "start_date": "2014-06",
+        "title": {
+          "name": "instructor-program & portfolio management risk analysis,fundamentals of project management",
+          "class": "services",
+          "role": "fulfillment",
+          "sub_role": "project_management",
+          "levels": []
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "children's hospital los angeles (chla)",
+          "size": "1001-5000",
+          "id": "V2hA7772fzGi6eSmyH6qfgVXqPOk",
+          "founded": 1901,
+          "industry": "hospital & health care",
+          "industry_v2": "hospitals and health care",
+          "location": {
+            "name": "los angeles, california, united states",
+            "locality": "los angeles",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "4650 sunset boulevard",
+            "address_line_2": null,
+            "postal_code": "90027",
+            "geo": "34.00,-118.21"
+          },
+          "linkedin_url": "linkedin.com/company/childrensla",
+          "linkedin_id": "2476",
+          "facebook_url": "facebook.com/childrensla",
+          "twitter_url": "twitter.com/childrensla",
+          "website": "chla.org"
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": "2017-07",
+        "start_date": "2012-07",
+        "title": {
+          "name": "senior project manager consultant",
+          "class": "services",
+          "role": "fulfillment",
+          "sub_role": "project_management",
+          "levels": [
+            "senior"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "ucla health",
+          "size": "10001+",
+          "id": "3WwCrn8p3woDQByail9fbAuWdu2o",
+          "founded": 1955,
+          "industry": "hospital & health care",
+          "industry_v2": "hospitals and health care",
+          "location": {
+            "name": "los angeles, california, united states",
+            "locality": "los angeles",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "757 westwood plaza",
+            "address_line_2": null,
+            "postal_code": "90095",
+            "geo": "34.00,-118.21"
+          },
+          "linkedin_url": "linkedin.com/company/ucla-health",
+          "linkedin_id": "2474",
+          "facebook_url": "facebook.com/uclahealth",
+          "twitter_url": "twitter.com/uclahealth",
+          "website": "uclahealth.org"
+        },
+        "location_names": [],
+        "end_date": "2011-03",
+        "start_date": "2009-11",
+        "title": {
+          "name": "senior it consultant",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": "information_technology",
+          "levels": [
+            "senior"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "20th century studios",
+          "size": "10001+",
+          "id": "gkeTGv9mWmaBnhJ34wdVbgmpyKBh",
+          "founded": null,
+          "industry": "media production",
+          "industry_v2": "media production",
+          "location": {
+            "name": "new york, new york, united states",
+            "locality": "new york",
+            "region": "new york",
+            "metro": "new york, new york",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "1211 avenue of the americas",
+            "address_line_2": null,
+            "postal_code": "10036",
+            "geo": "40.75,-73.98"
+          },
+          "linkedin_url": "linkedin.com/company/21st-century-fox",
+          "linkedin_id": "3146632",
+          "facebook_url": "facebook.com/20thcenturyfoxphilippines",
+          "twitter_url": "twitter.com/21cf",
+          "website": "21cf.com"
+        },
+        "location_names": [],
+        "end_date": "2009-05",
+        "start_date": "2007-10",
+        "title": {
+          "name": "director it",
+          "class": "services",
+          "role": "creative",
+          "sub_role": "journalism",
+          "levels": [
+            "director"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "the walt disney company",
+          "size": "10001+",
+          "id": "Kbvk4ci0CC7XexDSxkCjTQlCXLsM",
+          "founded": 1923,
+          "industry": "entertainment",
+          "industry_v2": "entertainment providers",
+          "location": {
+            "name": "burbank, california, united states",
+            "locality": "burbank",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "500 south buena vista street",
+            "address_line_2": null,
+            "postal_code": "91521",
+            "geo": "34.17,-118.32"
+          },
+          "linkedin_url": "linkedin.com/company/the-walt-disney-company",
+          "linkedin_id": "1292",
+          "facebook_url": "facebook.com/disney",
+          "twitter_url": "twitter.com/disneypost",
+          "website": "disney.com"
+        },
+        "location_names": [],
+        "end_date": "2007-10",
+        "start_date": "2006-04",
+        "title": {
+          "name": "senior project manager (consultant)",
+          "class": "services",
+          "role": "fulfillment",
+          "sub_role": "project_management",
+          "levels": [
+            "senior"
+          ]
+        },
+        "is_primary": false
+      },
+      {
+        "company": {
+          "name": "warner bros. entertainment",
+          "size": "10001+",
+          "id": "l4RoXl1JlkEzZeJrctVyDQ3HSTBB",
+          "founded": 1923,
+          "industry": "entertainment",
+          "industry_v2": "entertainment providers",
+          "location": {
+            "name": "burbank, california, united states",
+            "locality": "burbank",
+            "region": "california",
+            "metro": "los angeles, california",
+            "country": "united states",
+            "continent": "north america",
+            "street_address": "4000 warner boulevard",
+            "address_line_2": null,
+            "postal_code": "91522",
+            "geo": "34.17,-118.32"
+          },
+          "linkedin_url": "linkedin.com/company/warner-bros--entertainment",
+          "linkedin_id": "2470",
+          "facebook_url": "facebook.com/warnerbrosent",
+          "twitter_url": "twitter.com/wbpictures",
+          "website": "warnerbros.com"
+        },
+        "location_names": [],
+        "end_date": "2006",
+        "start_date": "2001",
+        "title": {
+          "name": "manager, sdm",
+          "class": "services",
+          "role": "creative",
+          "sub_role": "entertainment",
+          "levels": [
+            "manager"
+          ]
+        },
+        "is_primary": false
+      }
+    ],
+    "education": [
+      {
+        "school": {
+          "name": "california state university, los angeles",
+          "type": "post-secondary institution",
+          "id": "KzSO9FwztjczOI7h-Qa4og_0",
+          "location": {
+            "name": "los angeles, california, united states",
+            "locality": "los angeles",
+            "region": "california",
+            "country": "united states",
+            "continent": "north america"
+          },
+          "linkedin_url": "linkedin.com/school/california-state-university-los-angeles",
+          "facebook_url": "facebook.com/calstatela",
+          "twitter_url": "twitter.com/calstatela",
+          "linkedin_id": "16237",
+          "website": "calstatela.edu",
+          "domain": "calstatela.edu"
+        },
+        "degrees": [],
+        "start_date": null,
+        "end_date": null,
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "california state university, los angeles",
+          "type": "post-secondary institution",
+          "id": "KzSO9FwztjczOI7h-Qa4og_0",
+          "location": {
+            "name": "los angeles, california, united states",
+            "locality": "los angeles",
+            "region": "california",
+            "country": "united states",
+            "continent": "north america"
+          },
+          "linkedin_url": "linkedin.com/school/california-state-university-los-angeles",
+          "facebook_url": "facebook.com/calstatela",
+          "twitter_url": "twitter.com/calstatela",
+          "linkedin_id": "16237",
+          "website": "calstatela.edu",
+          "domain": "calstatela.edu"
+        },
+        "degrees": [
+          "bachelor of science",
+          "bachelors"
+        ],
+        "start_date": null,
+        "end_date": null,
+        "majors": [
+          "business",
+          "business finance"
+        ],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "university of the southwest",
+          "type": "post-secondary institution",
+          "id": "8h52bfyS5K9hcOs9V951lQ_0",
+          "location": {
+            "name": "hobbs, new mexico, united states",
+            "locality": "hobbs",
+            "region": "new mexico",
+            "country": "united states",
+            "continent": "north america"
+          },
+          "linkedin_url": "linkedin.com/school/university-of-the-southwest",
+          "facebook_url": "facebook.com/universityofthesouthwest",
+          "twitter_url": "twitter.com/usw_hobbsnm",
+          "linkedin_id": "1125642",
+          "website": "usw.edu",
+          "domain": "usw.edu"
+        },
+        "degrees": [],
+        "start_date": null,
+        "end_date": null,
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "university of the southwest",
+          "type": "post-secondary institution",
+          "id": "8h52bfyS5K9hcOs9V951lQ_0",
+          "location": {
+            "name": "hobbs, new mexico, united states",
+            "locality": "hobbs",
+            "region": "new mexico",
+            "country": "united states",
+            "continent": "north america"
+          },
+          "linkedin_url": "linkedin.com/school/university-of-the-southwest",
+          "facebook_url": "facebook.com/universityofthesouthwest",
+          "twitter_url": "twitter.com/usw_hobbsnm",
+          "linkedin_id": "1125642",
+          "website": "usw.edu",
+          "domain": "usw.edu"
+        },
+        "degrees": [
+          "master of business administration",
+          "masters"
+        ],
+        "start_date": null,
+        "end_date": null,
+        "majors": [
+          "business administration",
+          "finance"
+        ],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": null,
+        "degrees": [
+          "bachelors",
+          "bachelor of science"
+        ],
+        "start_date": null,
+        "end_date": null,
+        "majors": [],
+        "minors": [],
+        "gpa": null
+      }
+    ],
+    "profiles": [
+      {
+        "network": "linkedin",
+        "id": "15704012",
+        "url": "linkedin.com/in/lvasquez",
+        "username": "lvasquez"
+      },
+      {
+        "network": "linkedin",
+        "id": null,
+        "url": "linkedin.com/in/lisa-vasquez-mba-pmp-csm-b783135",
+        "username": "lisa-vasquez-mba-pmp-csm-b783135"
+      }
+    ],
+    "dataset_version": "33.1"
+  },
+  "evaluation": "enough_information",
+  "confidence_score": 0.7,
+  "missing_fields": [
+    "sources"
+  ],
+  "retry_count": 1
+}

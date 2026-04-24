@@ -1,0 +1,89 @@
+{
+  "prospect_input": {
+    "name": "Hadas Abouaf",
+    "title": "CEO",
+    "company": "Med Divide",
+    "linkedin_url": "https://www.linkedin.com/in/hadas-abouaf-50177a157/",
+    "company_website": ""
+  },
+  "summary": "Hadas Abouaf is the Chief Executive Officer at Med Divide, a company based in Los Angeles, California, specializing in health, wellness, and fitness services. Since 2014, she has been leading the organization, which focuses on providing nursing and wellness solutions. Notably, the health and wellness industry is experiencing significant growth, driven by increasing consumer awareness and demand for personalized healthcare services, positioning Med Divide to capitalize on these trends under her leadership.",
+  "search_results": [
+    "PDL profile found for hadas abouaf"
+  ],
+  "profile_enrichment": {
+    "full_name": "hadas abouaf",
+    "linkedin_url": "linkedin.com/in/hadas-abouaf-50177a157",
+    "industry": "health, wellness and fitness",
+    "skills": [],
+    "experience": [
+      {
+        "company": {
+          "name": "ceo at med divide registered nurse",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [
+          "los angeles, california, united states"
+        ],
+        "end_date": null,
+        "start_date": "2014",
+        "title": {
+          "name": "chief executive officer at med divide",
+          "class": "services",
+          "role": "health",
+          "sub_role": "wellness",
+          "levels": [
+            "cxo"
+          ]
+        },
+        "is_primary": true
+      },
+      {
+        "company": {
+          "name": "med divide nursing",
+          "size": null,
+          "id": null,
+          "founded": null,
+          "industry": null,
+          "industry_v2": null,
+          "location": null,
+          "linkedin_url": null,
+          "linkedin_id": null,
+          "facebook_url": null,
+          "twitter_url": null,
+          "website": null
+        },
+        "location_names": [],
+        "end_date": null,
+        "start_date": "2014",
+        "title": {
+          "name": "chief executive officer",
+          "class": "services",
+          "role": "health",
+          "sub_role": "wellness",
+          "levels": [
+            "cxo"
+          ]
+        },
+        "is_primary": false
+      }
+    ],
+    "education": [],
+    "source": "pdl"
+  },
+  "evaluation": "enough_information",
+  "confidence_score": 0.7,
+  "missing_fields": [
+    "sources"
+  ],
+  "retry_count": 1
+}
